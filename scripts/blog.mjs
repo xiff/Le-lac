@@ -108,7 +108,9 @@ export function article(a, L = 'fr') {
   const t = TXT[L], c = a[L], url = urlArticle(a.slug, L), image = BASE + a.image, r = SUF[L] ? '../../../' : '../../';
   const ld = [ORG, SITE, {
     '@type': 'BlogPosting', '@id': `${url}#article`, mainEntityOfPage: url, url, headline: c.titre, description: c.desc,
-    image: { '@type': 'ImageObject', url: image, width: 1600, height: a.hauteur, ...(a.auteur ? { creditText: a.auteur, license: a.licence[1], acquireLicensePage: a.page } : { creditText: t.nom }) },
+    image: { '@type': 'ImageObject', url: image, width: 1600, height: a.hauteur, ...(a.auteur
+      ? { creator: { '@type': 'Person', name: a.auteur }, creditText: a.auteur, copyrightNotice: a.auteur, license: a.licence[1], acquireLicensePage: a.page }
+      : { creator: { '@type': 'Organization', name: TXT.fr.nom, url: BASE }, creditText: t.nom, copyrightNotice: `© ${TXT.fr.nom}`, license: `${BASE}images/${SUF[L]}`, acquireLicensePage: `${BASE}images/${SUF[L]}` }) },
     datePublished: a.publie, dateModified: a.modifie, inLanguage: ILANG[L],
     author: { '@id': `${BASE}#org` }, publisher: { '@id': `${BASE}#org` }, isPartOf: { '@id': `${urlBlog(L)}#blog` },
     about: LEMAN, citation: a.sources.map(([, u]) => u),

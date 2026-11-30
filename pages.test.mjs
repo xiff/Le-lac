@@ -33,3 +33,12 @@ test('page Confidentialité : quatre langues, contact, services tiers, retour ve
     for (const m of ['contact@monlac.ch', 'Umami', 'Open-Meteo', 'existenz.ch', 'GitHub', 'hreflang="x-default"']) assert.ok(h.includes(m), `${l} : ${m}`);
   }
 });
+
+test('page Utilisation des images : quatre langues, contact, mention IA (cible de license dans les données structurées du blog)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  for (const [l, dir] of [['fr', ''], ['en', 'en/'], ['de', 'de/'], ['it', 'it/']]) {
+    const h = await readFile(new URL(`./images/${dir}index.html`, import.meta.url), 'utf8');
+    assert.match(h, new RegExp(`<html lang="${l}">`));
+    for (const m of ['contact@monlac.ch', 'SynthID', 'OpenStreetMap', `href="https://monlac.ch/images/${dir}"`]) assert.ok(h.includes(m), `${l} : ${m}`);
+  }
+});
