@@ -63,7 +63,7 @@ test('verdict : canicule, eau très chaude, gel', () => {
 
 import { PHRASES as PH } from './score.js';
 test('verdict et phrases en anglais', () => {
-  assert.match(verdict(calme, 'en').titre, /Splash: the water is 23°/);
+  assert.match(verdict(calme, 'en').titre, /In you go: the water’s 23°/);
   assert.match(verdict({ ...calme, code: 96 }, 'en').titre, /Storm/);
   for (const id of Object.keys(PH.fr)) assert.equal(PH.en[id].length, PH.fr[id].length);
 });
