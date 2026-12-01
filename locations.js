@@ -1,4 +1,4 @@
-// Location et écoles d'activités nautiques autour du Léman, vérifiées le 17 novembre 2026.
+// Location et écoles d'activités nautiques autour du Léman, vérifiées le 17 novembre 2026, revérifiées le 1er décembre 2026.
 // spot = plage la plus proche (spots.js) ; mois = saison d'ouverture si une source fiable la donne.
 // site = site officiel quand il est confirmé ; source = page qui atteste l'offre.
 // reserver (optionnel) : lien de réservation d'un partenaire ; le bouton n'apparaît que s'il est rempli.
@@ -134,17 +134,17 @@ export const LOCATIONS = [
     note: 'Sauna installé au Petit Port Eiffel, vue directe sur le lac, d’octobre à avril.',
     en: 'Sauna set up at the Petit Port Eiffel with a direct lake view, October to April.',
     source: 'https://www.loisirs.ch/activite/steam-on-the-water-vd/' },
-  { nom: 'Steam on the Water, la Maladaire', ville: 'La Tour-de-Peilz', spot: 'la-tour-de-peilz', activites: ['sauna'], mois: [11, 4], site: 'https://sauna-steam.ch',
-    note: "Au camping de la Maladaire (route de Saint-Maurice 310) : roulotte-sauna au bois au bord du lac, yourte de repos, tonneau privatisable. De début novembre 2026 à mi-avril 2027, 9h–22h (dès 15h le mercredi et le jeudi). 20 francs, 18 en tarif réduit, réservation en ligne.",
-    en: "At the Maladaire campsite (Route de Saint-Maurice 310): wood-fired sauna wagon on the shore, a rest yurt and a barrel sauna for private groups. Early November 2026 to mid-April 2027, 9am–10pm (from 3pm on Wednesdays and Thursdays). CHF 20, CHF 18 reduced, booked online.",
+  { nom: 'Steam on the Water, la Maladaire', ville: 'La Tour-de-Peilz', spot: 'la-tour-de-peilz', activites: ['sauna'], mois: [10, 4], site: 'https://sauna-steam.ch',
+    note: "Au camping de la Maladaire (route de Saint-Maurice 310) : roulotte-sauna au bois au bord du lac, yourte de repos, tonneau privatisable. De fin octobre 2026 à mi-avril 2027, 9h–22h (dès 15h le mercredi et le jeudi). 20 francs, 18 en tarif réduit, réservation en ligne.",
+    en: "At the Maladaire campsite (Route de Saint-Maurice 310): wood-fired sauna wagon on the shore, a rest yurt and a barrel sauna for private groups. Late October 2026 to mid-April 2027, 9am–10pm (from 3pm on Wednesdays and Thursdays). CHF 20, CHF 18 reduced, booked online.",
     source: 'https://www.badi-info.ch/sauna/vd_tour_de_peilz.htm' },
   { nom: 'La Banquise', ville: 'Genève', spot: 'plage-des-eaux-vives', activites: ['sauna'], mois: [1, 4], site: 'https://www.geneve.ch/banquise',
     note: 'Saunas au bois de la Ville de Genève, quai Gustave-Ador face au Jet d’eau, en fin d’hiver : séance de 60 minutes à 10 francs, sur réservation.',
     en: 'Wood-fired saunas run by the City of Geneva on Quai Gustave-Ador, facing the Jet d’eau, in late winter: 60-minute session for CHF 10, by booking.',
     source: 'https://www.geneve.ch/banquise' },
   { nom: 'Frisauna', ville: 'Gumefens', spot: 'gumefens', activites: ['sauna'], mois: [11, 3], site: 'https://frisauna.ch',
-    note: "Roulotte-sauna chauffée au bois au camping de Gumefens (L’Etrey 81), au bord du lac de la Gruyère, du 7 novembre 2026 au 26 mars 2027, fermée lundi et mardi, sur réservation.",
-    en: "Wood-fired sauna trailer at the Gumefens campsite (L’Etrey 81) on Lake Gruyère, 7 November 2026 to 26 March 2027, closed Mondays and Tuesdays, by booking.",
+    note: "Roulotte-sauna chauffée au bois au camping de Gumefens (L’Etrey 81), au bord du lac de la Gruyère, du 5 novembre 2026 au 21 mars 2027, fermée lundi et mardi, sur réservation.",
+    en: "Wood-fired sauna trailer at the Gumefens campsite (L’Etrey 81) on Lake Gruyère, 5 November 2026 to 21 March 2027, closed Mondays and Tuesdays, by booking.",
     source: 'https://fribourg.ch/fr/la-gruyere/wellness/frisauna/' },
   { nom: 'Les Rives Zen', ville: 'Estavayer-le-Lac', spot: 'estavayer-le-lac', mois: [10, 3], activites: ['sauna'], site: 'https://lesriveszen.ch/',
     note: "Sauna au bois et bain froid à la plage communale d’Estavayer, sur le lac de Neuchâtel, du 15 octobre 2026 au 29 mars 2027, du mercredi au dimanche (fermé lundi et mardi). 25 francs les 2 heures, 35 francs les 3 heures.",
@@ -187,8 +187,8 @@ export const LOCATIONS = [
     en: "Sauna boat on Lake Lucerne, moored in the harbour at the foot of the Seehotel Kastanienbaum; it only runs from April to September according to Lucerne Tourism.",
     source: 'https://www.luzern.com/de/poi/saunaboot' },
   { nom: "Wagensauna", ville: "Romanshorn (et rives voisines)", spot: 'romanshorn', activites: ['sauna'], site: "https://www.wagensauna.ch/",
-    note: "Sauna mobile en hiver sur la rive thurgovienne du lac de Constance (Romanshorn, Staad, Kesswil, Goldach, Bottighofen) : de 9h à 22h, dès 30 francs l’heure pour 1 à 2 personnes. Lieux changeants : voir le site.",
-    en: "Mobile winter sauna on the Thurgau shore of Lake Constance (Romanshorn, Staad, Kesswil, Goldach, Bottighofen): 9am to 10pm, from CHF 30 an hour for 1 to 2 people. Sites change: see the website.",
+    note: "Sauna mobile en hiver sur la rive suisse du lac de Constance, en Thurgovie et à Saint-Gall (Romanshorn, Staad, Kesswil, Goldach, Bottighofen) : de 9h à 22h, dès 30 francs l’heure pour 1 à 2 personnes. Lieux changeants : voir le site.",
+    en: "Mobile winter sauna on the Swiss shore of Lake Constance, in Thurgau and St. Gallen (Romanshorn, Staad, Kesswil, Goldach, Bottighofen): 9am to 10pm, from CHF 30 an hour for 1 to 2 people. Sites change: see the website.",
     source: "https://www.wagensauna.ch/standorte" },
   { nom: "Bodensee-Sauna Eschenz", ville: "Eschenz", spot: 'berlingen', activites: ['sauna'], mois: [12, 2], site: "https://bodensee-sauna.ch/",
     note: "Sauna privée au Buebebadi d’Eschenz, sur l’Untersee, jusqu’à six personnes : du 1er décembre 2026 au 28 février 2027, lundi–jeudi 16h–21h, vendredi–dimanche 10h–21h.",
