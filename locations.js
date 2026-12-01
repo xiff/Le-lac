@@ -118,6 +118,11 @@ export const LOCATIONS = [
     note: 'Sauna au bois privatif au bord de l’eau, esplanade de Port Gitana, jusqu’à 6 personnes, sur réservation.',
     en: 'Private wood-fired sauna by the water on the Port Gitana esplanade, up to 6 people, by booking.',
     source: 'https://agenda.ch/en/s/wellness/bellevue/saun-ice-hot-cold-concepts-5QL2J7Z8' },
+  // Ajout du 1er décembre 2026 : adresse d'après la page de l'exploitant (liste de ses emplacements) ; pas de page de réservation propre trouvée.
+  { nom: 'Saun’Ice La Savonnière', ville: 'Collonge-Bellerive', spot: 'collonge-bellerive-la-savonniere', activites: ['sauna'], site: 'https://saun-ice-hot-cold-concepts.agenda.ch/en',
+    note: 'Sauna au bord du lac à la plage de la Savonnière (chemin Armand-Dufaux 13), sur réservation en ligne.',
+    en: 'Lakeside sauna at La Savonnière beach (Chemin Armand-Dufaux 13), booked online.',
+    source: 'https://saun-ice-hot-cold-concepts.agenda.ch/en' },
   { nom: 'Saun’Ice Hermance', ville: 'Hermance', spot: 'hermance', activites: ['sauna'], site: 'https://agenda.ch/en/s/wellness/hermance/saun-ice-hot-cold-concepts-0nR3RA48',
     note: 'Sauna au bois privatif sur la plage d’Hermance (rue du Nord 44), jusqu’à 6 personnes, sur réservation.',
     en: 'Private wood-fired sauna on Hermance beach (Rue du Nord 44), up to 6 people, by booking.',
