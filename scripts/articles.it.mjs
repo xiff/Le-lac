@@ -134,6 +134,8 @@ ${h.listeLieux((x) => x.zone === 'geneve', L)}
 <h2>Dove noleggiare un paddle sul Lemano?</h2>
 ${h.listeLoc(['paddle'], L)}
 <p>Prezzi, orari e disponibilità cambiano: da verificare presso il noleggio prima di andare.</p>
+<h2>Quali regole rispettare sull’acqua?</h2>
+<p>Sulle acque ginevrine, il Cantone di Ginevra chiede almeno un ausilio di galleggiamento per persona oltre i 300 m dalla riva, nome e indirizzo del proprietario in un punto visibile della tavola e, di notte o con scarsa visibilità, una luce bianca visibile da tutti i lati (per un paddle basta una luce lampeggiante). Il paddle è vietato nella rada, a valle della linea che parte dalla diga nord di Port-Noir, e vicino agli imbarcaderi, salvo zone riservate. Di notte l’app dà al paddle «No»: senza luce nessuno ti vede sull’acqua.</p>
 <h2>Quale spiaggia scegliere per cominciare?</h2>
 <p>Una spiaggia con un accesso facile e un punto riparato dal vento del giorno: la freccia del vento di ogni <a href="{plages}">pagina di spiaggia</a> aiuta a scegliere la riva meno esposta.</p>
 `,

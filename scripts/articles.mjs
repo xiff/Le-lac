@@ -354,7 +354,7 @@ ${listeLieux((x) => x.zone === 'geneve', L)}
   },
   {
     slug: 'paddle-leman', publie: '2026-10-26', modifie: '2026-10-30', ...IMG.paddle,
-    sources: [OPENMETEO, ...LOCATIONS.filter((l) => l.activites.includes('paddle')).map((l) => [l.nom, l.site ?? l.source])],
+    sources: [OPENMETEO, ['État de Genève, « Paddle, windsurf, wingfoil, parawing et kitesurf »', 'https://www.ge.ch/naviguer-geneve/paddle-windsurf-wingfoil-parawing-kitesurf'], ...LOCATIONS.filter((l) => l.activites.includes('paddle')).map((l) => [l.nom, l.site ?? l.source])],
     fr: {
       titre: 'Paddle sur le Léman : quand le lac est assez calme, et où louer',
       h1: 'Paddle sur le Léman : quand sortir et où louer',
@@ -373,6 +373,8 @@ ${listeLieux((x) => x.zone === 'geneve', L)}
 <h2>Où louer un paddle sur le Léman ?</h2>
 ${listeLoc(['paddle'], L)}
 <p>Prix, horaires et disponibilités changent : à vérifier auprès du loueur avant d’y aller.</p>
+<h2>Quelles règles respecter sur l’eau ?</h2>
+<p>Sur les eaux genevoises, l’État de Genève demande au moins une aide à la flottaison par personne à plus de 300 m de la rive, le nom et l’adresse du propriétaire à un endroit visible de la planche et, de nuit ou par mauvaise visibilité, un feu blanc visible de tous les côtés (un feu à éclats suffit pour un paddle). Le paddle est interdit dans la rade, en aval de la ligne partant de la digue nord du Port-Noir, et près des débarcadères, sauf zones réservées. La nuit, l’app note le paddle « Non » : sans lumière, personne ne vous voit sur l’eau.</p>
 <h2>Quelle plage choisir pour débuter ?</h2>
 <p>Une plage avec une entrée facile et un endroit abrité du vent du jour : la flèche de vent de chaque <a href="{plages}">page de plage</a> aide à choisir la rive la moins exposée.</p>`,
     },
@@ -394,6 +396,8 @@ ${listeLoc(['paddle'], L)}
 <h2>Where can you rent a paddleboard on Lake Geneva?</h2>
 ${listeLoc(['paddle'], L)}
 <p>Prices, hours and availability change: check with the rental place before you go.</p>
+<h2>What rules apply on the water?</h2>
+<p>On Geneva’s waters, the State of Geneva requires at least one buoyancy aid per person beyond 300 m from the shore, the owner’s name and address in a visible place on the board and, at night or in poor visibility, a white light visible all round (a flashing light is enough on a paddleboard). Paddleboarding is banned in the harbour, downstream of the line from the Port-Noir north breakwater, and near landing stages, except in designated areas. At night the app rates paddleboarding “No”: without a light, nobody can see you on the water.</p>
 <h2>Which beach is best for beginners?</h2>
 <p>A beach with easy access and shelter from the day’s wind: the wind arrow on each <a href="{plages}">beach page</a> helps you pick the least exposed shore.</p>`,
     },
@@ -729,19 +733,19 @@ for (const { img, altIA, ...a } of [...articlesSaisons(DEJA), ...articleComparat
 const DATES = {
   'choc-thermique-eau-froide': ['2026-10-28', '2026-11-17'], 'plages-lac-zurich': ['2026-10-28', '2026-11-13'],
   'temperature-lac-neuchatel': ['2026-10-28', '2026-11-24'], 'plages-lac-neuchatel': ['2026-10-28', '2026-11-13'],
-  'saunas-bord-du-leman': ['2026-10-29', '2026-11-24'], 'buvettes-restaurants-bord-du-leman': ['2026-10-29', '2026-11-01'],
+  'saunas-bord-du-leman': ['2026-10-29', '2026-11-24'], 'buvettes-restaurants-bord-du-leman': ['2026-10-29', '2026-12-01'],
   'plages-lac-lugano': ['2026-10-29', '2026-11-13'], 'temperature-lac-zurich': ['2026-10-30', '2026-11-24'],
   'plages-lac-bienne': ['2026-10-30', '2026-11-13'], 'bise-leman': ['2026-10-30', '2026-11-02'],
   'plages-lac-thoune': ['2026-10-30', '2026-11-13'], 'temperature-lac-lugano': ['2026-10-31', '2026-11-24'],
   'plages-lac-joux': ['2026-10-31', '2026-11-13'], 'bain-d-hiver-leman': ['2026-10-31', '2026-11-17'],
-  'paddle-leman': ['2026-11-01', '2026-11-04'], 'plages-lac-constance': ['2026-11-01', '2026-11-13'],
+  'paddle-leman': ['2026-11-01', '2026-12-01'], 'plages-lac-constance': ['2026-11-01', '2026-11-13'],
   'temperature-lac-bienne': ['2026-11-01', '2026-11-24'], 'plages-lac-morat': ['2026-11-02', '2026-11-13'],
   'plages-geneve': ['2026-11-02', '2026-11-05'], 'plages-lac-majeur': ['2026-11-02', '2026-11-13'],
-  'bain-d-hiver-zurich': ['2026-11-02'], 'plages-lac-lucerne': ['2026-11-03', '2026-11-13'],
+  'bain-d-hiver-zurich': ['2026-11-02', '2026-12-01'], 'plages-lac-lucerne': ['2026-11-03', '2026-11-13'],
   'temperature-lac-thoune': ['2026-11-03'], 'kitesurf-windsurf-wingfoil-leman': ['2026-11-03', '2026-11-17'],
   'plages-lac-gruyere': ['2026-11-04', '2026-11-13'], 'temperature-lac-gruyere': ['2026-11-04'],
   'plages-lac-zoug': ['2026-11-04', '2026-11-13'], 'materiel-bain-d-hiver': ['2026-11-05', '2026-11-08'],
-  'plages-lac-brienz': ['2026-11-05', '2026-11-13'], 'saunas-lac-de-zurich': ['2026-11-05'],
+  'plages-lac-brienz': ['2026-11-05', '2026-11-13'], 'saunas-lac-de-zurich': ['2026-11-05', '2026-12-01'],
   'plages-lac-bret': ['2026-11-05', '2026-11-13'], 'temperature-lac-leman': ['2026-11-06'],
   'temperature-lac-constance': ['2026-11-06'], 'plages-lac-hallwil': ['2026-11-06', '2026-11-13'],
   'plages-leman-rive-francaise': ['2026-11-07', '2026-11-10'], 'plages-lac-sion': ['2026-11-07', '2026-11-13'],

@@ -134,6 +134,8 @@ ${h.listeLieux((x) => x.zone === 'geneve', L)}
 <h2>Wo kann man auf dem Genfersee ein Paddle mieten?</h2>
 ${h.listeLoc(['paddle'], L)}
 <p>Preise, Zeiten und Verfügbarkeit ändern sich: Frag vor dem Hingehen beim Verleih nach.</p>
+<h2>Welche Regeln gelten auf dem Wasser?</h2>
+<p>Auf Genfer Gewässern verlangt der Kanton Genf ab 300 m vom Ufer mindestens eine Schwimmhilfe pro Person, Name und Adresse des Besitzers gut sichtbar auf dem Board und nachts oder bei schlechter Sicht ein weisses, rundum sichtbares Licht (beim SUP genügt ein Blinklicht). In der Rade, unterhalb der Linie ab der Nordmole von Port-Noir, und in der Nähe von Schiffsstegen ist Paddeln verboten, ausser in eigens dafür vorgesehenen Zonen. Nachts bewertet die App das Paddeln mit «Nein»: Ohne Licht sieht dich auf dem Wasser niemand.</p>
 <h2>Welchen Badeplatz wählt man für den Anfang?</h2>
 <p>Einen Badeplatz mit leichtem Einstieg und einer vor dem Wind des Tages geschützten Stelle: Der Windpfeil auf jeder <a href="{plages}">Badeplatz-Seite</a> hilft, das am wenigsten exponierte Ufer zu wählen.</p>
 `,
