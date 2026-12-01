@@ -733,7 +733,7 @@ for (const { img, altIA, ...a } of [...articlesSaisons(DEJA), ...articleComparat
 const DATES = {
   'choc-thermique-eau-froide': ['2026-10-28', '2026-11-17'], 'plages-lac-zurich': ['2026-10-28', '2026-11-13'],
   'temperature-lac-neuchatel': ['2026-10-28', '2026-11-24'], 'plages-lac-neuchatel': ['2026-10-28', '2026-11-13'],
-  'saunas-bord-du-leman': ['2026-10-29', '2026-11-24'], 'buvettes-restaurants-bord-du-leman': ['2026-10-29', '2026-11-01'],
+  'saunas-bord-du-leman': ['2026-10-29', '2026-11-24'], 'buvettes-restaurants-bord-du-leman': ['2026-10-29', '2026-12-01'],
   'plages-lac-lugano': ['2026-10-29', '2026-11-13'], 'temperature-lac-zurich': ['2026-10-30', '2026-11-24'],
   'plages-lac-bienne': ['2026-10-30', '2026-11-13'], 'bise-leman': ['2026-10-30', '2026-11-02'],
   'plages-lac-thoune': ['2026-10-30', '2026-11-13'], 'temperature-lac-lugano': ['2026-10-31', '2026-11-24'],
