@@ -5,7 +5,7 @@ import { valeurMatin, dateMatin, degMatin } from './matin.mjs';
 import { SPOTS, LACS, lacDe, REGIONS, nomLac } from '../spots.js';
 import { texteLieu, villeDe, nomPlage } from '../traductions.js';
 import { LIEUX } from '../lieux.js';
-import { URLS_BLOG, plagesCitees } from './blog.mjs';
+import { URLS_BLOG, DATES_BLOG, plagesCitees } from './blog.mjs';
 import { ARTICLES } from './articles.mjs';
 import { pied, langues } from './pied.mjs';
 import { readFileSync } from 'node:fs';
@@ -318,6 +318,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   }
   // Présentation : quatre langues ; blog : français et anglais seulement pour l'instant.
   const urls = ['', ...LANGUES.map((l) => `presentation/${SUF[l]}`), ...LANGUES.map((l) => `plage/${SUF[l]}`), ...LANGUES.map((l) => `confidentialite/${SUF[l]}`), ...LANGUES.map((l) => `images/${SUF[l]}`), ...URLS_BLOG, ...SPOTS.flatMap((s) => LANGUES.map((l) => `plage/${s.id}/${SUF[l]}`))];
-  await writeFile('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${BASE}${u}</loc>${u.startsWith('plage/') ? `<lastmod>${new Date().toISOString().slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
+  const lastmod = (u) => (u.startsWith('plage/') ? new Date().toISOString().slice(0, 10) : DATES_BLOG[u]);
+  await writeFile('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${BASE}${u}</loc>${lastmod(u) ? `<lastmod>${lastmod(u)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
   console.log(`${SPOTS.length * LANGUES.length} pages de plage (${LANGUES.join(', ')}) et sitemap.xml générés.`);
 }
