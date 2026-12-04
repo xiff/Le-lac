@@ -203,6 +203,8 @@ export const flux = () => Object.fromEntries(LANGUES.filter((l) => articles(l).l
     img: `blog/img/min/${a.image.split('/').pop().replace('.jpg', '')}`, lacs: [a.lac ?? 'leman'].flat(), plages: plagesCitees(a) })) }]));
 
 export const URLS_BLOG = LANGUES.flatMap((l) => (articles(l).length ? [`blog/${SUF[l]}`, ...articles(l).map((a) => `blog/${a.slug}/${SUF[l]}`)] : []));
+// Date de dernière modification de chaque adresse du blog, pour le lastmod du sitemap : l'article, ou le plus récent pour une liste.
+export const DATES_BLOG = Object.fromEntries(LANGUES.flatMap((l) => (articles(l).length ? [[`blog/${SUF[l]}`, articles(l).map((a) => a.modifie).sort().at(-1)], ...articles(l).map((a) => [`blog/${a.slug}/${SUF[l]}`, a.modifie])] : [])));
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   for (const l of LANGUES) {

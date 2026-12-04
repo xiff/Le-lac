@@ -42,3 +42,11 @@ test('page Utilisation des images : quatre langues, contact, mention IA (cible d
     for (const m of ['contact@monlac.ch', 'SynthID', 'OpenStreetMap', `href="https://monlac.ch/images/${dir}"`]) assert.ok(h.includes(m), `${l} : ${m}`);
   }
 });
+
+test('sitemap : chaque adresse du blog a sa date de mise à jour', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const s = await readFile(new URL('./sitemap.xml', import.meta.url), 'utf8');
+  const blog = s.split('\n').filter((l) => l.includes('/blog/'));
+  assert.ok(blog.length > 0);
+  for (const l of blog) assert.match(l, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/, l);
+});
