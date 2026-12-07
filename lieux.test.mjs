@@ -10,6 +10,8 @@ test('plage la plus proche', () => {
 });
 test('chaque lieu a les champs requis', () => {
   for (const l of LIEUX) for (const k of ['nom', 'ville', 'zone', 'type', 'note']) assert.ok(l[k], `${l.nom} : ${k}`);
+  const noms = LIEUX.map((l) => l.nom); // le nom sert de clé aux traductions allemande et italienne
+  assert.deepEqual(noms.filter((n, i) => noms.indexOf(n) !== i), []);
 });
 
 import { fermeture } from './lieux.js';
