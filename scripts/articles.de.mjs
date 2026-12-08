@@ -85,11 +85,12 @@ ${h.listeLoc(['sauna'], L)}
     bref: 'Die Badewasserqualität des Genfersees wird von den Behörden überwacht: In Genf veröffentlicht der <strong>Kanton</strong> datierte Analysen Badeplatz für Badeplatz; rund um den See veröffentlicht die <strong>CIPEL</strong> eine Karte und eine Einstufung der Badeplätze. Eine Analyse gilt nur für den Moment, in dem sie gemacht wurde: Vor dem Baden muss man ihr Datum ansehen. Mein See zeigt eine Qualität nur an, wenn die Analyse weniger als 30 Tage alt ist, und verweist sonst auf die Quelle.',
     html: (L) => `
 <h2>Wer kontrolliert die Wasserqualität der Badeplätze am Genfersee?</h2>
-<p>In Genf untersucht der Kanton das Wasser der Strände und Badestellen und veröffentlicht die Ergebnisse; sie werden auch als offene Daten über das Genfer Raumdateninformationssystem (SITG) verbreitet. Für den ganzen See veröffentlicht die Internationale Kommission zum Schutz des Genfersees (CIPEL) eine Karte der Badeplätze mit ihrer Einstufung.</p>
+<p>In Genf untersucht der Kanton das Wasser der Strände und Badestellen und veröffentlicht die Ergebnisse; sie werden auch als offene Daten über das Genfer Raumdateninformationssystem (SITG) verbreitet. Für den ganzen See veröffentlicht die Internationale Kommission zum Schutz des Genfersees (CIPEL) eine Karte der Badeplätze mit ihrer Einstufung. Laut dem Kanton werden rund dreissig öffentliche Seezugänge, die Rhone oberhalb der Mündung der Arve und der Strand von La Plaine in Dardagny alle drei bis vier Wochen kontrolliert, von Mitte April bis Ende September. Stellen mit schlechter bakteriologischer Qualität (mehr als 1000 <i>E. coli</i> und mehr als 300 Enterokokken pro 100 ml) werden mit Badeverbotstafeln gekennzeichnet.</p>
 <h2>Wie liest man die Einstufung eines Badeplatzes?</h2>
-<p>Die Genfer Badeplätze werden in Kategorien eingeteilt, von «ausgezeichnetem bis gutem» Wasser bis zu Wasser «von mangelhafter Qualität», dazwischen «gut bis ausreichend» und «kann vorübergehend verschmutzt sein». Ist ein Badeplatz mit «kann vorübergehend verschmutzt sein» bewertet, sollte man besonders nach einem Gewitter nicht baden, wenn abfliessendes Regenwasser in den See gelangt. Wasser «von mangelhafter Qualität» bedeutet, dass vom Baden abgeraten wird.</p>
+<p>Auf der Karte der CIPEL werden die Badeplätze in vier Kategorien eingeteilt: Wasser «von ausgezeichneter bis guter Qualität», «von guter bis mittlerer Qualität», «kann vorübergehend verschmutzt sein» und «von schlechter Qualität – nicht baden»; ein Badeplatz kann auch «in Einstufung» sein. Die Genfer Analysen tragen ähnliche Bezeichnungen («gut», «mittel», «kann vorübergehend verschmutzt sein»), mit dem Datum der Probenahme. Ist ein Badeplatz mit «kann vorübergehend verschmutzt sein» bewertet, sollte man besonders nach einem Gewitter nicht baden, wenn abfliessendes Regenwasser in den See gelangt. Wasser «von schlechter Qualität» bedeutet, dass man nicht baden soll.</p>
 <h2>Warum ist das Datum der Analyse so wichtig?</h2>
 <p>Weil sich das Wasser verändert: Regen, Gewitter, Wind und Temperatur verändern die Lage von einer Woche zur nächsten. Eine Probe vom Sommer sagt nichts über das Wasser im Herbst. Deshalb zeigt die <a href="{app}">App</a> die Qualität nur an, wenn die Analyse weniger als 30 Tage alt ist; die Jahreseinstufung sagt nichts über das Wasser von heute aus und wird deshalb nicht als solches angezeigt.</p>
+<p>Ausserhalb der Saison gibt es keine Analysen: 2026 stammen die letzten veröffentlichten Genfer Proben vom 31. August und 1. September. Von Oktober bis Mitte April zeigt die App für die Genfer Badeplätze deshalb keine Qualität an; das heisst nicht, dass das Wasser schlecht ist, sondern nur, dass es keine aktuelle Messung gibt. Zu jeder Jahreszeit empfiehlt der Kanton, in den 48 Stunden nach starkem Regen, Gewittern oder Bise nicht zu baden, auch beim <a href="{blog:bain-d-hiver-leman}">Winterbaden</a>.</p>
 <h2>Wo prüft man die Wasserqualität vor dem Baden?</h2>
 <ul class="liste">
   <li><strong>Genfer Badeplätze</strong>: die Seite des Kantons zur Badewasserqualität.</li>
@@ -179,7 +180,16 @@ ${h.listeLoc(['windsurf', 'wing'], L)}
 ${h.listeLoc(['wakeboard', 'wakesurf', 'ski'], L)}
 <p>Tarife, Saisons und Zeiten sind bei jeder Schule zu prüfen.</p>
 <h2>Braucht man einen Ausweis?</h2>
-<p>Bei einer Ausfahrt mit einer Schule oder einem Fahrer nein: Er steuert das Boot. Der Kanton Genf hält fest, dass die Ausübung auf dem Genfersee frei ist und die Regeln die Sicherheit der anderen Nutzer bezwecken; sie betreffen vor allem diejenigen, die ihr eigenes Boot benutzen.</p>`,
+<p>Bei einer Ausfahrt mit einer Schule oder einem Fahrer nein: Er steuert das Boot. Der Kanton Genf hält fest, dass die Ausübung auf dem Genfersee frei ist und die Regeln die Sicherheit der anderen Nutzer bezwecken; sie betreffen vor allem diejenigen, die ihr eigenes Boot benutzen.</p>
+<h2>Welche Regeln gelten auf dem Genfersee?</h2>
+<p>Der Kanton Genf fasst sie so zusammen:</p>
+<ul class="liste">
+  <li><strong>Weg vom Ufer</strong>: verboten auf Fliessgewässern und in der 300-Meter-Uferzone, ausser auf eigens dafür reservierten Wasserflächen; in Genf zudem verboten unterhalb einer Linie von der Nordmole des Port-Noir zur Schiffsstation Perle-du-Lac.</li>
+  <li><strong>Mindestens 50 Meter</strong> zwischen Boot, gezogener Person und jedem anderen Boot oder Badenden.</li>
+  <li><strong>Zwei Personen an Bord</strong>: Der Fahrer wird von einer Person begleitet, die für das Seil zuständig ist und die gezogene Person beobachtet.</li>
+  <li><strong>Nur tagsüber</strong>, bei klarer Sicht, frühestens ab 8 Uhr und spätestens bis 21 Uhr; deshalb bewertet die App diese Sportarten nachts mit «Nein».</li>
+  <li><strong>Höchstens zwei Wasserskifahrer</strong> hinter demselben Boot und ein nicht elastisches Zugseil.</li>
+</ul>`,
   },
   'buvettes-restaurants-bord-du-leman': {
     titre: 'Buvetten und Restaurants am Genfersee: unsere Adressen mit den Füssen im Wasser',

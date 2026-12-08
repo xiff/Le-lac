@@ -85,11 +85,12 @@ ${h.listeLoc(['sauna'], L)}
     bref: 'La qualità dell’acqua di balneazione del Lemano è monitorata dalle autorità: a Ginevra il <strong>cantone</strong> pubblica analisi datate spiaggia per spiaggia; intorno al lago la <strong>CIPEL</strong> pubblica una mappa e una classificazione delle spiagge. Un’analisi vale solo per il momento in cui è stata fatta: prima di fare il bagno bisogna guardarne la data. Il mio lago mostra una qualità solo se l’analisi ha meno di 30 giorni, altrimenti rimanda alla fonte.',
     html: (L) => `
 <h2>Chi controlla la qualità dell’acqua delle spiagge del Lemano?</h2>
-<p>A Ginevra il cantone analizza l’acqua delle spiagge e dei luoghi di balneazione e ne pubblica i risultati; sono diffusi anche come dati aperti dal sistema informativo del territorio ginevrino (SITG). Per l’insieme del lago, la Commissione internazionale per la protezione delle acque del Lemano (CIPEL) pubblica una mappa delle spiagge con la loro classificazione.</p>
+<p>A Ginevra il cantone analizza l’acqua delle spiagge e dei luoghi di balneazione e ne pubblica i risultati; sono diffusi anche come dati aperti dal sistema informativo del territorio ginevrino (SITG). Per l’insieme del lago, la Commissione internazionale per la protezione delle acque del Lemano (CIPEL) pubblica una mappa delle spiagge con la loro classificazione. Secondo il cantone, una trentina di accessi pubblici al lago, il Rodano a monte della confluenza con l’Arve e la spiaggia della Plaine a Dardagny sono controllati ogni tre-quattro settimane, da metà aprile a fine settembre. I siti con acqua di cattiva qualità batteriologica (più di 1000 <i>E. coli</i> e più di 300 enterococchi per 100 ml) sono segnalati da cartelli di divieto di balneazione.</p>
 <h2>Come leggere la classificazione di una spiaggia?</h2>
-<p>Le spiagge ginevrine sono classificate in categorie, dall’acqua «eccellente o buona» all’acqua «di scarsa qualità», passando per «buona o sufficiente» e «può essere temporaneamente inquinata». Quando una spiaggia è valutata «può essere temporaneamente inquinata», conviene evitare il bagno soprattutto dopo un temporale, quando le acque di dilavamento arrivano al lago. Un’acqua «di scarsa qualità» significa che la balneazione è sconsigliata.</p>
+<p>Sulla mappa della CIPEL le spiagge sono classificate in quattro categorie: acqua «di qualità da eccellente a buona», «di qualità da buona a media», «che può essere temporaneamente inquinata» e «di cattiva qualità – non fare il bagno»; una spiaggia può anche essere «in corso di classificazione». Le analisi ginevrine usano diciture simili («buona», «media», «può essere temporaneamente inquinata»), con la data del prelievo. Quando una spiaggia è valutata «può essere temporaneamente inquinata», conviene evitare il bagno soprattutto dopo un temporale, quando le acque di dilavamento arrivano al lago. Un’acqua «di cattiva qualità» significa che non bisogna fare il bagno.</p>
 <h2>Perché la data dell’analisi conta tanto?</h2>
 <p>Perché l’acqua cambia: pioggia, temporali, vento e temperatura modificano la situazione da una settimana all’altra. Un prelievo estivo non dice nulla sull’acqua in autunno. Per questo l’<a href="{app}">app</a> mostra la qualità solo se l’analisi ha meno di 30 giorni; la classificazione annuale non dice nulla sull’acqua del giorno e quindi non è mostrata come tale.</p>
+<p>Fuori stagione non ci sono analisi: nel 2026 gli ultimi prelievi ginevrini pubblicati risalgono al 31 agosto e al 1° settembre. Da ottobre a metà aprile l’app non mostra quindi alcuna qualità per le spiagge ginevrine; non significa che l’acqua sia cattiva, solo che non esiste una misura recente. In ogni stagione il cantone raccomanda di non fare il bagno nelle 48 ore successive a forti piogge, temporali o bise, anche per un <a href="{blog:bain-d-hiver-leman}">bagno invernale</a>.</p>
 <h2>Dove verificare la qualità dell’acqua prima del bagno?</h2>
 <ul class="liste">
   <li><strong>Spiagge ginevrine</strong>: la pagina del cantone dedicata alla qualità dell’acqua di balneazione.</li>
@@ -179,7 +180,16 @@ ${h.listeLoc(['windsurf', 'wing'], L)}
 ${h.listeLoc(['wakeboard', 'wakesurf', 'ski'], L)}
 <p>Tariffe, stagioni e orari sono da verificare presso ogni scuola.</p>
 <h2>Serve una patente?</h2>
-<p>Per un’uscita con una scuola o un pilota, no: è lui a guidare la barca. Il cantone di Ginevra precisa che la pratica è libera sul Lemano e che le regole mirano alla sicurezza degli altri utenti; riguardano soprattutto chi usa la propria barca.</p>`,
+<p>Per un’uscita con una scuola o un pilota, no: è lui a guidare la barca. Il cantone di Ginevra precisa che la pratica è libera sul Lemano e che le regole mirano alla sicurezza degli altri utenti; riguardano soprattutto chi usa la propria barca.</p>
+<h2>Quali regole rispettare sul Lemano?</h2>
+<p>Il Cantone di Ginevra le riassume così:</p>
+<ul class="liste">
+  <li><strong>Lontano dalle rive</strong>: vietato sui corsi d’acqua e nella zona rivierasca dei 300 metri, salvo negli specchi d’acqua riservati a questo scopo; a Ginevra vietato anche a valle di una linea tra la diga nord del Port-Noir e l’imbarcadero della Perle-du-Lac.</li>
+  <li><strong>Almeno 50 metri</strong> tra la barca, la persona trainata e qualsiasi altra barca o bagnante.</li>
+  <li><strong>Due persone a bordo</strong>: il pilota è accompagnato da una persona addetta alla corda, che sorveglia la persona trainata.</li>
+  <li><strong>Solo di giorno</strong>, con tempo chiaro, dalle 8 al più presto alle 21 al più tardi; per questo l’app dà «No» a queste attività di notte.</li>
+  <li><strong>Al massimo due sciatori</strong> dietro la stessa barca, e una corda di traino non elastica.</li>
+</ul>`,
   },
   'buvettes-restaurants-bord-du-leman': {
     titre: 'Chioschi e ristoranti in riva al Lemano: i nostri indirizzi con i piedi nell’acqua',

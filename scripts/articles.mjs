@@ -98,6 +98,7 @@ const OPENMETEO = ['Open-Meteo', 'https://open-meteo.com'];
 const METEOSUISSE = ['MétéoSuisse, les vents du Léman', 'https://www.meteoschweiz.admin.ch/wetter/wetter-und-klima-von-a-bis-z/winde-genfersee.html'];
 const CIPEL = ['CIPEL, carte des plages', 'https://www.cipel.org/carte-des-plages/'];
 const GE_QUALITE = ['Canton de Genève, qualité de l’eau de baignade', 'https://www.ge.ch/plages-lieux-baignade-eaux-vives-geneve/qualite-eau-baignade'];
+const GE_FAQ = ['Canton de Genève, questions sur la qualité sanitaire de l’eau de baignade', 'https://www.ge.ch/node/39189'];
 const SITG = ['SITG, plages et qualité des eaux de baignade (opendata.swiss)', 'https://opendata.swiss/fr/dataset?q=ECO_PLAGES'];
 const BPA = ['BPA, une bouée de natation peut sauver une vie', 'https://www.bfu.ch/media/gdkcesaq/baignade-en-eaux-libres-une-bouee-de-natation-peut-sauver-une-vie.pdf'];
 const RNLI = ['RNLI, « Float to live » : le choc du froid', 'https://rnli.org/news-and-media/2017/may/25/rnli-says-fight-your-instincts-not-the-water-to-help-stay-alive'];
@@ -274,7 +275,7 @@ ${listeLoc(['sauna'], L)}
   },
   {
     slug: 'qualite-eau-baignade-leman', publie: '2026-11-08', modifie: '2026-11-08', ...IMG.vidy,
-    sources: [GE_QUALITE, SITG, CIPEL],
+    sources: [GE_QUALITE, GE_FAQ, SITG, CIPEL],
     fr: {
       titre: 'Qualité de l’eau de baignade au Léman : comment savoir si on peut se baigner',
       h1: 'Qualité de l’eau de baignade au Léman : comment la vérifier',
@@ -282,11 +283,12 @@ ${listeLoc(['sauna'], L)}
       bref: 'La qualité de l’eau de baignade du Léman est suivie par les autorités : à Genève, le <strong>canton</strong> publie des analyses datées plage par plage ; autour du lac, la <strong>CIPEL</strong> publie une carte et un classement des plages. Une analyse ne vaut que pour le moment où elle a été faite : avant de se baigner, il faut regarder sa date. Mon Lac n’affiche une qualité que si l’analyse a moins de 30 jours, et renvoie sinon vers la source.',
       html: () => `
 <h2>Qui contrôle la qualité de l’eau des plages du Léman ?</h2>
-<p>À Genève, le canton analyse l’eau des plages et des lieux de baignade et publie les résultats ; ils sont aussi diffusés en données ouvertes par le système d’information du territoire genevois (SITG). Pour l’ensemble du lac, la Commission internationale pour la protection des eaux du Léman (CIPEL) publie une carte des plages avec leur classement.</p>
+<p>À Genève, le canton analyse l’eau des plages et des lieux de baignade et publie les résultats ; ils sont aussi diffusés en données ouvertes par le système d’information du territoire genevois (SITG). Pour l’ensemble du lac, la Commission internationale pour la protection des eaux du Léman (CIPEL) publie une carte des plages avec leur classement. Selon le canton, une trentaine d’accès publics au lac, le Rhône en amont de sa jonction avec l’Arve et la plage de la Plaine à Dardagny sont contrôlés toutes les trois à quatre semaines, de mi-avril à fin septembre. Les sites dont l’eau est de mauvaise qualité bactériologique (plus de 1000 <i>E. coli</i> et plus de 300 entérocoques pour 100 ml) sont signalés par des panneaux d’interdiction de baignade.</p>
 <h2>Comment lire le classement d’une plage ?</h2>
-<p>Les plages genevoises sont classées en catégories, de l’eau « excellente à bonne » à l’eau « de mauvaise qualité », en passant par « bonne à moyenne » et « pouvant être momentanément polluée ». Quand une plage est notée « pouvant être momentanément polluée », la baignade est à éviter en particulier après un orage, quand les eaux de ruissellement arrivent au lac. Une eau « de mauvaise qualité » signifie que la baignade est déconseillée.</p>
+<p>Sur la carte de la CIPEL, les plages sont classées en quatre catégories : eau « de qualité excellente à bonne », « de qualité bonne à moyenne », « pouvant être momentanément polluée » et « de mauvaise qualité – ne pas se baigner » ; une plage peut aussi être « en cours de classification ». Les analyses genevoises portent des libellés voisins (« bonne », « moyenne », « peut être momentanément polluée »), avec la date du prélèvement. Quand une plage est notée « pouvant être momentanément polluée », la baignade est à éviter en particulier après un orage, quand les eaux de ruissellement arrivent au lac. Une eau « de mauvaise qualité » signifie qu’il ne faut pas se baigner.</p>
 <h2>Pourquoi la date de l’analyse compte autant ?</h2>
 <p>Parce que l’eau change : pluie, orage, vent et température modifient la situation d’une semaine à l’autre. Un prélèvement de l’été ne dit rien de l’eau en automne. C’est pourquoi l’<a href="{app}">app</a> n’affiche la qualité que si l’analyse date de moins de 30 jours ; le classement annuel ne dit rien de l’eau du jour et n’est donc pas affiché comme tel.</p>
+<p>Hors saison, il n’y a plus d’analyse : en 2026, les derniers prélèvements genevois publiés datent du 31 août et du 1er septembre. D’octobre à mi-avril, l’app n’affiche donc aucune qualité pour les plages genevoises ; cela ne veut pas dire que l’eau est mauvaise, seulement qu’aucune mesure récente n’existe. En toute saison, le canton recommande de ne pas se baigner dans les 48 heures qui suivent de fortes pluies, des orages ou de la bise, y compris pour un <a href="{blog:bain-d-hiver-leman}">bain d’hiver</a>.</p>
 <h2>Où vérifier la qualité de l’eau avant de se baigner ?</h2>
 <ul class="liste">
   <li><strong>Plages genevoises</strong> : la page du canton consacrée à la qualité de l’eau de baignade.</li>
@@ -302,11 +304,12 @@ ${listeLoc(['sauna'], L)}
       bref: 'Lake Geneva’s bathing water is monitored by the authorities: in Geneva, the <strong>canton</strong> publishes dated test results beach by beach; around the lake, <strong>CIPEL</strong> publishes a beach map and ratings. A test only holds for the moment it was taken, so check its date before swimming. My Lake only shows water quality when the test is less than 30 days old, and otherwise links to the source.',
       html: () => `
 <h2>Who checks the water quality at Lake Geneva’s beaches?</h2>
-<p>In Geneva, the canton tests the water at beaches and swimming spots and publishes the results; they are also released as open data by the Geneva land information system (SITG). For the whole lake, the International Commission for the Protection of Lake Geneva (CIPEL) publishes a map of beaches with their ratings.</p>
+<p>In Geneva, the canton tests the water at beaches and swimming spots and publishes the results; they are also released as open data by the Geneva land information system (SITG). For the whole lake, the International Commission for the Protection of Lake Geneva (CIPEL) publishes a map of beaches with their ratings. According to the canton, about thirty public lake access points, the Rhône upstream of its confluence with the Arve and the Plaine beach at Dardagny are tested every three to four weeks, from mid-April to the end of September. Sites where the bacteriological quality is poor (more than 1,000 <i>E. coli</i> and more than 300 enterococci per 100 ml) are marked with no-swimming signs.</p>
 <h2>How do you read a beach’s rating?</h2>
-<p>Geneva beaches are rated in categories, from “excellent to good” water to “poor” water, via “good to fair” and “may be temporarily polluted”. When a beach is rated “may be temporarily polluted”, avoid swimming especially after a thunderstorm, when run-off reaches the lake. “Poor” water means swimming is not advised.</p>
+<p>On CIPEL’s map, beaches fall into four categories: “excellent to good” water, “good to fair” water, water that “may be temporarily polluted” and “poor water – do not swim”; a beach can also be “being classified”. Geneva’s own tests use similar labels (“good”, “fair”, “may be temporarily polluted”), with the date the sample was taken. When a beach is rated “may be temporarily polluted”, avoid swimming especially after a thunderstorm, when run-off reaches the lake. “Poor” water means you should not swim.</p>
 <h2>Why does the date of the test matter so much?</h2>
 <p>Because the water changes: rain, storms, wind and temperature alter things from one week to the next. A summer sample says nothing about the water in autumn. That is why the <a href="{app}">app</a> only shows water quality when the test is less than 30 days old; the annual rating says nothing about today’s water, so it is not shown as such.</p>
+<p>Out of season there are no tests: in 2026, the last published Geneva samples date from 31 August and 1 September. From October to mid-April the app therefore shows no water quality for Geneva beaches; that does not mean the water is bad, only that there is no recent measurement. Whatever the season, the canton advises not to swim within 48 hours of heavy rain, thunderstorms or bise, and that includes a <a href="{blog:bain-d-hiver-leman}">winter swim</a>.</p>
 <h2>Where can you check the water quality before swimming?</h2>
 <ul class="liste">
   <li><strong>Geneva beaches</strong>: the canton’s bathing water quality page.</li>
@@ -468,7 +471,16 @@ ${listeLoc(['windsurf', 'wing'], L)}
 ${listeLoc(['wakeboard', 'wakesurf', 'ski'], L)}
 <p>Tarifs, saisons et horaires sont à vérifier auprès de chaque école.</p>
 <h2>Faut-il un permis ?</h2>
-<p>Pour une sortie avec une école ou un pilote, non : c’est lui qui conduit le bateau. Le canton de Genève précise que la pratique est libre sur le Léman, et que les règles visent la sécurité des autres usagers ; elles concernent surtout ceux qui utilisent leur propre bateau.</p>`,
+<p>Pour une sortie avec une école ou un pilote, non : c’est lui qui conduit le bateau. Le canton de Genève précise que la pratique est libre sur le Léman, et que les règles visent la sécurité des autres usagers ; elles concernent surtout ceux qui utilisent leur propre bateau.</p>
+<h2>Quelles règles respecter sur le Léman ?</h2>
+<p>Le canton de Genève les résume ainsi :</p>
+<ul class="liste">
+  <li><strong>Loin des rives</strong> : interdit sur les cours d’eau et dans la zone riveraine des 300 mètres, sauf sur les plans d’eau réservés à cet effet ; à Genève, interdit aussi en aval d’une ligne entre la digue nord du Port-Noir et le débarcadère de la Perle-du-Lac.</li>
+  <li><strong>50 mètres au moins</strong> entre le bateau, la personne tractée et tout autre bateau ou baigneur.</li>
+  <li><strong>Deux personnes à bord</strong> : le pilote est accompagné d’une personne chargée de la corde, qui surveille la personne tractée.</li>
+  <li><strong>De jour seulement</strong>, par temps clair, de 8 h au plus tôt à 21 h au plus tard ; c’est pourquoi l’app note ces activités « Non » la nuit.</li>
+  <li><strong>Deux skieurs au plus</strong> derrière le même bateau, et une corde de traction non élastique.</li>
+</ul>`,
     },
     en: {
       titre: 'Wakeboarding, wakesurfing and water-skiing on Lake Geneva: schools and clubs',
@@ -487,7 +499,16 @@ ${listeLoc(['wakeboard', 'wakesurf', 'ski'], L)}
 ${listeLoc(['wakeboard', 'wakesurf', 'ski'], L)}
 <p>Prices, seasons and hours should be checked with each school.</p>
 <h2>Do you need a licence?</h2>
-<p>Not for an outing with a school or a driver: they drive the boat. The canton of Geneva states that these sports are free on Lake Geneva and that the rules aim at the safety of other lake users; they mostly concern people using their own boat.</p>`,
+<p>Not for an outing with a school or a driver: they drive the boat. The canton of Geneva states that these sports are free on Lake Geneva and that the rules aim at the safety of other lake users; they mostly concern people using their own boat.</p>
+<h2>What rules apply on Lake Geneva?</h2>
+<p>The canton of Geneva sums them up as follows:</p>
+<ul class="liste">
+  <li><strong>Away from the shore</strong>: banned on rivers and within the 300-metre shore zone, except on stretches of water set aside for it; in Geneva, also banned downstream of a line from the north breakwater of Port-Noir to the Perle-du-Lac landing stage.</li>
+  <li><strong>At least 50 metres</strong> between the boat, the person being towed and any other boat or swimmer.</li>
+  <li><strong>Two people on board</strong>: the driver is accompanied by a person in charge of the rope, who watches the person being towed.</li>
+  <li><strong>Daylight only</strong>, in clear weather, from 8 am at the earliest to 9 pm at the latest; that is why the app rates these activities “No” at night.</li>
+  <li><strong>No more than two skiers</strong> behind the same boat, and a tow rope that is not elastic.</li>
+</ul>`,
     },
   },
   {
@@ -750,8 +771,8 @@ const DATES = {
   'temperature-lac-constance': ['2026-11-06'], 'plages-lac-hallwil': ['2026-11-06', '2026-11-13'],
   'plages-leman-rive-francaise': ['2026-11-07', '2026-11-10'], 'plages-lac-sion': ['2026-11-07', '2026-11-13'],
   'temperature-lac-joux': ['2026-11-07', '2026-11-24'], 'plages-lac-aegeri': ['2026-11-07', '2026-11-13'],
-  'wakeboard-wakesurf-ski-nautique-leman': ['2026-11-08'], 'plages-lac-greifensee': ['2026-11-08', '2026-11-13'],
-  'saunas-flottants-bateaux-saunas-suisse': ['2026-11-08'], 'qualite-eau-baignade-leman': ['2026-11-09'],
+  'wakeboard-wakesurf-ski-nautique-leman': ['2026-11-08', '2026-12-08'], 'plages-lac-greifensee': ['2026-11-08', '2026-11-13'],
+  'saunas-flottants-bateaux-saunas-suisse': ['2026-11-08'], 'qualite-eau-baignade-leman': ['2026-11-09', '2026-12-08'],
   'plages-lac-sarnen': ['2026-11-09', '2026-11-13'], 'temperature-lac-majeur': ['2026-11-09'],
   'plages-lac-silvaplana': ['2026-11-10', '2026-11-13'], 'afterdrop-se-rechauffer': ['2026-11-10', '2026-11-12'],
   'plages-lac-brenets': ['2026-11-10'], 'temperature-lac-lucerne': ['2026-11-10', '2026-11-24'],
