@@ -828,10 +828,10 @@ LACS_GUIDES.forEach((l, i) => { DATES[`lac-${l}-sable-familles-coucher-de-soleil
   for (const a of futurs) if (hiver(a.slug)) DATES[a.slug] = [REPLAN];
   reste.forEach((a, i) => { DATES[a.slug] = [new Date(debut + Math.round(i * pas / 864e5) * 864e5).toISOString().slice(0, 10)]; });
 }
-// Articles d'hiver du 9 décembre 2026 (articles.hiver2*.mjs) : datés après la replanification pour ne pas décaler les articles déjà programmés.
-Object.assign(DATES, { 'marches-de-noel-bord-des-lacs': ['2026-12-10'], 'bains-du-nouvel-an-suisse': ['2026-12-12'], 'bain-d-hiver-qui-doit-demander-avis-medical': ['2026-12-14'],
-  'fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver': ['2026-12-16'], 'pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver': ['2026-12-18'], 'prix-saunas-bains-d-hiver-suisse': ['2026-12-20'],
-  'balades-d-hiver-bord-du-lac-transports-publics': ['2026-12-23'], 'bise-noire-bise-claire': ['2026-12-27'], 'oiseaux-d-hiver-lacs-suisses': ['2027-01-06'], 'bain-d-hiver-avec-des-enfants': ['2027-01-09'] });
+// Articles d'hiver du 9 décembre 2026 (articles.hiver2*.mjs), resserrés du 10 au 14 décembre à la demande de l'éditeur : datés après la replanification pour ne pas décaler les articles déjà programmés.
+Object.assign(DATES, { 'marches-de-noel-bord-des-lacs': ['2026-12-10'], 'bains-du-nouvel-an-suisse': ['2026-12-10'], 'bain-d-hiver-qui-doit-demander-avis-medical': ['2026-12-11'],
+  'fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver': ['2026-12-11'], 'pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver': ['2026-12-12'], 'prix-saunas-bains-d-hiver-suisse': ['2026-12-12'],
+  'balades-d-hiver-bord-du-lac-transports-publics': ['2026-12-13'], 'bise-noire-bise-claire': ['2026-12-13'], 'oiseaux-d-hiver-lacs-suisses': ['2026-12-14'], 'bain-d-hiver-avec-des-enfants': ['2026-12-14'] });
 for (const a of ARTICLES) [a.publie, a.modifie = a.publie] = DATES[a.slug]; // température de l'eau par lac, déjà en quatre langues
 etoffer(ARTICLES); // compléments sourcés (scripts/articles.ajouts.mjs)
 ajouterSaisons(ARTICLES); // température mois par mois (scripts/articles.saisons.mjs)
