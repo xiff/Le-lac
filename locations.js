@@ -113,7 +113,7 @@ export const LOCATIONS = [
   { nom: 'Hammam et sauna des Bains des Pâquis', ville: 'Genève', spot: 'bains-des-paquis', mois: [9, 5], activites: ['sauna'], site: 'https://www.bains-des-paquis.ch/',
     note: "Sauna, hammam et bain turc sur la jetée, du 20 septembre 2026 au 23 mai 2027 : 9h–21h30 du mardi au vendredi, jusqu’à 22h30 le lundi et le week-end (dès 8h le dimanche) ; mardi réservé aux femmes. 22 francs, 15 francs le lundi ; on enchaîne avec le lac.",
     en: "Sauna, hammam and Turkish bath on the jetty, 20 September 2026 to 23 May 2027: 9am–9.30pm Tuesday to Friday, until 10.30pm on Mondays and weekends (from 8am on Sundays); Tuesday is women only. CHF 22, CHF 15 on Mondays; then straight into the lake.",
-    source: 'https://www.badi-info.ch/a/geneve-paquis.html' },
+    source: 'https://www.bains-des-paquis.ch/en/sauna-hammam-et-bain-turc' },
   { nom: 'Saun’Ice Port Gitana', ville: 'Bellevue', spot: 'bellevue', activites: ['sauna'], site: 'https://agenda.ch/en/s/wellness/bellevue/saun-ice-hot-cold-concepts-5QL2J7Z8',
     note: 'Sauna au bois privatif au bord de l’eau, esplanade de Port Gitana, jusqu’à 6 personnes, sur réservation.',
     en: 'Private wood-fired sauna by the water on the Port Gitana esplanade, up to 6 people, by booking.',
