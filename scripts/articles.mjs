@@ -10,6 +10,7 @@ import { articlesSaunas } from './articles.saunas.mjs';
 import { articlesBaignade } from './articles.baignade.mjs';
 import { articlesHiver } from './articles.hiver.mjs';
 import { articlesHiver2a } from './articles.hiver2a.mjs';
+import { retoucher } from './articles.liens.mjs';
 import { articlesHiver2b } from './articles.hiver2b.mjs';
 import { articlesHiver2c } from './articles.hiver2c.mjs';
 import { articlesHiver2d } from './articles.hiver2d.mjs';
@@ -837,6 +838,7 @@ etoffer(ARTICLES); // compléments sourcés (scripts/articles.ajouts.mjs)
 ajouterSaisons(ARTICLES); // température mois par mois (scripts/articles.saisons.mjs)
 // Publication programmée : les pages sont régénérées toutes les 3 h (eau.yml) ; un article ne sort qu'à partir de sa date (UTC).
 export const AUJOURDHUI = process.env.BLOG_DATE ?? new Date().toISOString().slice(0, 10); // BLOG_DATE : pour prévisualiser une date
+retoucher(ARTICLES, AUJOURDHUI); // renvois vers les articles d'hiver récents, une retouche par jour (scripts/articles.liens.mjs)
 ARTICLES.splice(0, ARTICLES.length, ...ARTICLES.filter((a) => a.publie <= AUJOURDHUI));
 // Illustrations IA en tête (scripts/illustrations.mjs), ajoutées le 13 novembre 2026.
 // Température du Léman : l'eau du matin (plus froide et plus chaude des plages) en tête de l'article, chaque jour.
