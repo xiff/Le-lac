@@ -97,7 +97,7 @@ document.documentElement.classList.add('js'); // les photos .voile attendent leu
 ${donnees ? `<link rel="modulepreload" href="${r}spots.js">
 <link rel="preload" href="${r}eau.json" as="fetch" crossorigin>
 ` : ''}<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld })}</script>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="3fac0d48-00cf-403c-87f1-19e4a21bbe68"></script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1329ae5d379f4f489474d2d6dbb22fbf"}'></script>
 </head>`;
 
 // Image d'article : tête (prioritaire) ou image secondaire dans le corps (chargée plus tard).

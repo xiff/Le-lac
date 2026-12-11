@@ -30,7 +30,7 @@ test('page Confidentialité : quatre langues, contact, services tiers, retour ve
   for (const [l, dir] of [['fr', ''], ['en', 'en/'], ['de', 'de/'], ['it', 'it/']]) {
     const h = await readFile(new URL(`./confidentialite/${dir}index.html`, import.meta.url), 'utf8');
     assert.match(h, new RegExp(`<html lang="${l}">`));
-    for (const m of ['contact@monlac.ch', 'Umami', 'Open-Meteo', 'existenz.ch', 'GitHub', 'hreflang="x-default"']) assert.ok(h.includes(m), `${l} : ${m}`);
+    for (const m of ['contact@monlac.ch', 'Open-Meteo', 'existenz.ch', 'GitHub', 'Cloudflare', 'hreflang="x-default"']) assert.ok(h.includes(m), `${l} : ${m}`);
   }
 });
 
