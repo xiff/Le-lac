@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fondue avec vue sur le lac : buvettes et restos ouverts en hiver en Suisse · Mon Lac</title>
+<meta name="description" content="Bains des Pâquis à Genève, Hüttli am See à Lucerne, Wake-Inn à Tenero, bateau-fondue sur le lac de Zurich : les adresses où une source confirme la fondue en hiver.">
+<link rel="canonical" href="https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/">
+<link rel="alternate" hreflang="fr" href="https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/">
+<link rel="alternate" hreflang="en" href="https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/en/">
+<link rel="alternate" hreflang="de" href="https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/de/">
+<link rel="alternate" hreflang="it" href="https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/it/">
+<link rel="alternate" hreflang="x-default" href="https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/">
+<script>
+document.documentElement.classList.add('js'); // les photos .voile attendent leur chargement (sans JS, elles restent visibles)
+// Arrivée sur le blog : on propose la langue choisie par le visiteur (mémorisée par l'app), quand la page existe dans cette langue.
+// Un clic sur le sélecteur de langue mémorise le choix (même clé que l'app) : on ne redirige plus ensuite.
+(() => { try {
+  const L = ['fr', 'en', 'de', 'it'], ici = document.documentElement.lang;
+  addEventListener('click', (e) => { const a = e.target.closest?.('.langues a'); if (a) localStorage.setItem('langue', a.hreflang); });
+  const voulue = localStorage.getItem('langue'); // pas de repli sur la langue du navigateur : les robots (en-US) seraient renvoyés vers la version anglaise
+  if (!L.includes(voulue) || voulue === ici || sessionStorage.getItem('langue-vue')) return;
+  sessionStorage.setItem('langue-vue', '1'); // une seule redirection par visite : le retour arrière ne boucle pas
+  const autre = document.querySelector('link[rel="alternate"][hreflang="' + voulue + '"]');
+  if (autre) location.replace(new URL(autre.href).pathname + location.search + location.hash);
+} catch {} })();
+</script>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Fondue avec vue sur le lac : buvettes et restos ouverts en hiver en Suisse · Mon Lac">
+<meta property="og:description" content="Bains des Pâquis à Genève, Hüttli am See à Lucerne, Wake-Inn à Tenero, bateau-fondue sur le lac de Zurich : les adresses où une source confirme la fondue en hiver.">
+<meta property="og:url" content="https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/">
+<meta property="og:image" content="https://monlac.ch/blog/img/ia/apres-bain-boisson-chaude.jpg">
+<meta property="og:locale" content="fr_CH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d4a5c">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../plage/plage.css">
+<link rel="preload" href="../../fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="../../spots.js">
+<link rel="preload" href="../../eau.json" as="fetch" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://monlac.ch/#org","name":"Mon Lac","alternateName":["My Lake","Mein See","Il mio lago"],"url":"https://monlac.ch/","logo":{"@type":"ImageObject","url":"https://monlac.ch/icons/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://monlac.ch/#site","name":"Mon Lac","url":"https://monlac.ch/","inLanguage":["fr-CH","en","de-CH","it-CH"],"publisher":{"@id":"https://monlac.ch/#org"}},{"@type":"BlogPosting","@id":"https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/#article","mainEntityOfPage":"https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/","url":"https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/","headline":"Fondue avec vue sur le lac : buvettes et restos ouverts en hiver en Suisse","description":"Bains des Pâquis à Genève, Hüttli am See à Lucerne, Wake-Inn à Tenero, bateau-fondue sur le lac de Zurich : les adresses où une source confirme la fondue en hiver.","image":{"@type":"ImageObject","url":"https://monlac.ch/blog/img/ia/apres-bain-boisson-chaude.jpg","width":1600,"height":893,"creator":{"@type":"Organization","name":"Mon Lac","url":"https://monlac.ch/"},"creditText":"Mon Lac","copyrightNotice":"© Mon Lac","license":"https://monlac.ch/images/","acquireLicensePage":"https://monlac.ch/images/"},"datePublished":"2026-12-11","dateModified":"2026-12-11","inLanguage":"fr-CH","author":{"@id":"https://monlac.ch/#org"},"publisher":{"@id":"https://monlac.ch/#org"},"isPartOf":{"@id":"https://monlac.ch/blog/#blog"},"about":{"@type":"LakeBodyOfWater","name":"Lac Léman","alternateName":"Lake Geneva","sameAs":"https://www.wikidata.org/wiki/Q6403"},"citation":["https://www.geneve.com/fr/boire-manger/restaurants/ou-manger-une-fondue-a-geneve","https://www.luzern.com/de/package/fondue-zauber-im-huettli-am-see","https://www.ticino.ch/it/commons/details/Wake-Inn-Winter-Edition/149147.html","https://zsg.ch/en/dream-cruises/offer-dream-cruises/cheese-fondue-cruise","https://www.zuerich.com/de/besuchen/restaurants/chaes-fondue-schiff","https://saunarolle.ch"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Mon Lac","item":"https://monlac.ch/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://monlac.ch/blog/"},{"@type":"ListItem","position":3,"name":"Où manger une fondue ou boire un vin chaud au bord d’un lac suisse en hiver ?","item":"https://monlac.ch/blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/"}]}]}</script>
+</head>
+<body>
+<header>
+  <div class="haut"><a class="marque" translate="no" href="../../?lang=fr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>Mon Lac</a><nav class="langues" translate="no" aria-label="Langue"><a href="../../blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/en/" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a href="../../blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a><a href="../../blog/fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver/it/" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a></nav></div>
+  <nav class="ariane" aria-label="Fil d’Ariane"><a href="../../?lang=fr">Mon Lac</a> › <a href="../../blog/">Blog</a></nav>
+  <h1>Où manger une fondue ou boire un vin chaud au bord d’un lac suisse en hiver ?</h1>
+  <p class="releve">Par la rédaction de Mon Lac · publié le <time datetime="2026-12-11">11 décembre 2026</time></p>
+</header>
+<main class="article">
+  <figure class="une"><picture><source type="image/webp" srcset="../../blog/img/min/apres-bain-boisson-chaude-640.webp 640w, ../../blog/img/min/apres-bain-boisson-chaude-1200.webp 1200w, ../../blog/img/min/apres-bain-boisson-chaude-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 680px"><img class="voile" onload="this.classList.add('ok')" onerror="this.classList.add('ok')" src="../../blog/img/ia/apres-bain-boisson-chaude.jpg" alt="Un banc de bois avec un gobelet fumant, un bonnet jaune et des lunettes de natation ; une serviette et un peignoir sur une barrière, une tente au loin" srcset="../../blog/img/min/apres-bain-boisson-chaude-640.jpg 640w, ../../blog/img/min/apres-bain-boisson-chaude-1200.jpg 1200w, ../../blog/img/ia/apres-bain-boisson-chaude.jpg 1600w" sizes="(max-width: 700px) 100vw, 680px" width="1600" height="893" fetchpriority="high"></picture><figcaption>Illustration générée par IA</figcaption></figure>
+  <section class="bref" aria-labelledby="bref"><h2 id="bref">En bref</h2><p>Quatre adresses ont une <strong>fondue confirmée par l’office du tourisme</strong> en hiver, au bord même de l’eau : la <strong>buvette des Bains des Pâquis</strong> à Genève, les <strong>Hüttli am See</strong> du Seehotel Kastanienbaum près de Lucerne (de novembre à février, apéritif au <strong>vin chaud</strong> compris), le <strong>Wake-Inn Winter Edition</strong> à Tenero sur le lac Majeur (25 octobre 2026 – 25 mars 2027) et le <strong>bateau-fondue</strong> de la compagnie de navigation du lac de Zurich (décembre à mars). D’autres restos au bord de l’eau restent ouverts toute l’année, sans fondue confirmée.</p></section>
+  <h2>Comment on a choisi</h2>
+<p>Nous sommes partis des bars et restos au bord de l’eau de notre carte qui sont ouverts en hiver, puis nous avons cherché, pour chacun, ce qu’une source (office du tourisme, site du lieu) confirme. Une adresse n’est dite « fondue » que si une source le dit. Pour l’été et la liste complète des buvettes du Léman, voir <a href="../../blog/buvettes-restaurants-bord-du-leman/">nos adresses les pieds dans l’eau</a>.</p>
+<h2>Léman : les Bains des Pâquis, à Genève</h2>
+<p>C’est l’adresse que tout le monde cite. Genève Tourisme décrit les Bains des Pâquis comme le lieu où les amateurs viennent manger une fondue en admirant les lumières de la ville ; la buvette est ouverte toute l’année. On peut enchaîner sauna (22 francs, 15 le lundi, du 20 septembre 2026 au 23 mai 2027), plongeon dans le lac et caquelon : toute l’histoire est dans notre article sur les Bains des Pâquis. Plus modeste, le sauna associatif de Rolle offre une boisson chaude après la séance (apporte ta tasse).</p>
+<h2>Lac des Quatre-Cantons : les Hüttli am See</h2>
+<p>Au Seehotel Kastanienbaum, sur la rive à quelques kilomètres de Lucerne, des cabanes de 2, 4 ou 6 places (et un chalet plus grand) se dressent sur la terrasse du lac de début novembre à fin février, selon Lucerne Tourisme. Les cabanes se ferment à moitié et sont chauffées par un feu, des couvertures et des coussins chauffants. La formule commence par un <strong>apéritif au vin chaud</strong> et du pain cuit sur un bâton au brasero, puis châtaignes, fondue au fromage ou chinoise, dessert : dès 79 francs par personne d’après la page (tarif de saison à vérifier). Réservation obligatoire, midi de 12 h à 14 h et soir dès 17 h 30 ; la chinoise se commande au moins 24 heures à l’avance.</p>
+<h2>Lac Majeur : le Wake-Inn Winter Edition, à Tenero</h2>
+<p>Le bar de plage du centre nautique de Tenero se met à l’heure d’hiver : Ticino Turismo annonce une « fondue spéciale au fromage au bord du lac », boissons d’hiver et plats chauds, du 25 octobre 2026 au 25 mars 2027 (Via al Lido 4). Les seuls horaires publiés sont partiels (mardi et mercredi 12 h – 18 h) : appelle avant. Bonus : il est sur le parcours de la balade d’hiver Tenero – Ascona (voir nos balades d’hiver).</p>
+<h2>Lac de Zurich : la fondue sur l’eau</h2>
+<p>Pas de buvette fondue sur la rive confirmée par Zurich Tourisme, mais un bateau : le « Chäs-Fondue-Schiff » de la Zürichsee-Schifffahrtsgesellschaft part de Zurich à 19 h 30 et revient vers 21 h 45, bateau chauffé, de décembre à mars selon la compagnie. Dates et réservation sur zsg.ch.</p>
+<h2>Ouverts l’hiver, sans fondue confirmée</h2>
+<p>Notre carte liste d’autres restos au bord de l’eau ouverts toute l’année, sans qu’une source confirme une fondue. Bonnes adresses pour un verre ou un repas face au lac en hiver :</p>
+<p>Les prix changent d’une saison à l’autre : vérifie toujours sur le site du lieu avant d’y aller. L’eau, le vent et la bise du jour, plage par plage, sont dans l’<a href="../../?lang=fr">app Mon Lac</a>.</p>
+  <section class="eau-du-jour" id="eau-du-jour" aria-labelledby="t-eau"><h2 id="t-eau">L’eau du Léman en ce moment</h2>
+    <p id="eau-live">La température de chaque plage est dans <a href="../../?lang=fr">l’app Mon Lac</a>, mise à jour toutes les trois heures.</p></section>
+  <section class="sources" aria-labelledby="t-sources"><h2 id="t-sources">Sources</h2><ul>
+    <li><a href="https://www.geneve.com/fr/boire-manger/restaurants/ou-manger-une-fondue-a-geneve">Genève Tourisme, « Où manger une fondue à Genève »</a></li>
+    <li><a href="https://www.luzern.com/de/package/fondue-zauber-im-huettli-am-see">Lucerne Tourisme, « Fondue-Zauber im Hüttli am See »</a></li>
+    <li><a href="https://www.ticino.ch/it/commons/details/Wake-Inn-Winter-Edition/149147.html">Ticino Turismo, « Wake-Inn Winter Edition »</a></li>
+    <li><a href="https://zsg.ch/en/dream-cruises/offer-dream-cruises/cheese-fondue-cruise">Zürichsee-Schifffahrtsgesellschaft, « Cheese Fondue Cruise »</a></li>
+    <li><a href="https://www.zuerich.com/de/besuchen/restaurants/chaes-fondue-schiff">Zürich Tourismus, « Chäs-Fondue-Schiff »</a></li>
+    <li><a href="https://saunarolle.ch">SaunaRolle</a></li>
+  </ul></section>
+  <a class="bouton" href="../../?lang=fr">Voir le lac aujourd’hui</a>
+</main>
+<footer class="pied">
+  <span>Météo <a href="https://open-meteo.com">Open-Meteo</a> · eau à 70 cm : <a href="https://www.alplakes.eawag.ch">Alplakes, Eawag</a> (CC BY 4.0), modèle mis à jour toutes les 3 h.<br>Indicatif : le lac a toujours le dernier mot.<br>Sans compte ni cookie. Mesure d’audience anonyme, sans cookie.</span>
+  <div class="liens"><a href="../../presentation/">À propos</a><a href="../../plage/">Toutes les plages</a><a href="../../blog/">Blog</a><a href="../../confidentialite/">Confidentialité</a></div>
+</footer>
+<script type="module">
+// Écart de température du moment, depuis le même fichier que l'app ; le texte de repli reste si le réseau manque.
+import { SPOTS, valeurProche } from '../../spots.js';
+const d = await fetch('../../eau.json').then((x) => x.json()).catch(() => null);
+// Les plages du lac dont parle l'article (le Léman par défaut).
+const v = SPOTS.filter((s) => ["leman"].includes(s.lac ?? 'leman')).map((s) => [s, valeurProche(d?.spots?.[s.id])]).filter(([, t]) => t != null).sort((a, b) => a[1] - b[1]);
+if (v.length && v[0][1] === v.at(-1)[1] && false) document.getElementById('eau-live').innerHTML = "".replace('§T', v[0][1].toFixed(1).replace('.', ',') + ' °C');
+else if (v.length) {
+  const f = ([s, t]) => ({ t: t.toFixed(1).replace('.', ',') + ' °C', a: '<a href="../../plage/' + s.id + '/">' + s.nom + '</a>' });
+  document.getElementById('eau-live').innerHTML = "En ce moment, l’eau va de <strong>§F</strong> (§FA) à <strong>§C</strong> (§CA), à 70 cm sous la surface. Le détail de chaque plage est dans <a href=\"../../?lang=fr\">l’app</a>."
+    .replace('§FA', f(v[0]).a).replace('§F', f(v[0]).t).replace('§CA', f(v.at(-1)).a).replace('§C', f(v.at(-1)).t);
+}
+</script>
+</body>
+</html>
