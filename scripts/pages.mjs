@@ -154,6 +154,7 @@ ${LANGUES.map((l) => `<link rel="alternate" hreflang="${l}" href="${urls[l]}">`)
 <link rel="modulepreload" href="${r}../../spots.js">
 <link rel="modulepreload" href="${r}../../score.js">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1329ae5d379f4f489474d2d6dbb22fbf"}'></script>
 </head>
 <body data-id="${s.id}">
 <header>
@@ -230,6 +231,7 @@ ${LANGUES.map((l) => `<link rel="alternate" hreflang="${l}" href="${BASE}plage/$
 <link rel="modulepreload" href="${r}../spots.js">
 <link rel="modulepreload" href="${r}../score.js">
 <link rel="preload" href="${r}../eau.json" as="fetch" crossorigin>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1329ae5d379f4f489474d2d6dbb22fbf"}'></script>
 </head>
 <body class="large">
 <header>
