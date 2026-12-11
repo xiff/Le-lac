@@ -154,7 +154,6 @@ ${LANGUES.map((l) => `<link rel="alternate" hreflang="${l}" href="${urls[l]}">`)
 <link rel="modulepreload" href="${r}../../spots.js">
 <link rel="modulepreload" href="${r}../../score.js">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="3fac0d48-00cf-403c-87f1-19e4a21bbe68"></script>
 </head>
 <body data-id="${s.id}">
 <header>
@@ -231,7 +230,6 @@ ${LANGUES.map((l) => `<link rel="alternate" hreflang="${l}" href="${BASE}plage/$
 <link rel="modulepreload" href="${r}../spots.js">
 <link rel="modulepreload" href="${r}../score.js">
 <link rel="preload" href="${r}../eau.json" as="fetch" crossorigin>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="3fac0d48-00cf-403c-87f1-19e4a21bbe68"></script>
 </head>
 <body class="large">
 <header>
