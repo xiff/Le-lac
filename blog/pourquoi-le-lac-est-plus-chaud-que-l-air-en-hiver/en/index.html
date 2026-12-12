@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Why the lake is warmer than the air in winter · My Lake</title>
+<meta name="description" content="Water’s heat capacity, huge volume, mixing and stored summer heat: why the lake stays milder than the air in winter, and how to read the gap in the app.">
+<link rel="canonical" href="https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/en/">
+<link rel="alternate" hreflang="fr" href="https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/">
+<link rel="alternate" hreflang="en" href="https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/en/">
+<link rel="alternate" hreflang="de" href="https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/de/">
+<link rel="alternate" hreflang="it" href="https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/it/">
+<link rel="alternate" hreflang="x-default" href="https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/">
+<script>
+document.documentElement.classList.add('js'); // les photos .voile attendent leur chargement (sans JS, elles restent visibles)
+// Arrivée sur le blog : on propose la langue choisie par le visiteur (mémorisée par l'app), quand la page existe dans cette langue.
+// Un clic sur le sélecteur de langue mémorise le choix (même clé que l'app) : on ne redirige plus ensuite.
+(() => { try {
+  const L = ['fr', 'en', 'de', 'it'], ici = document.documentElement.lang;
+  addEventListener('click', (e) => { const a = e.target.closest?.('.langues a'); if (a) localStorage.setItem('langue', a.hreflang); });
+  const voulue = localStorage.getItem('langue'); // pas de repli sur la langue du navigateur : les robots (en-US) seraient renvoyés vers la version anglaise
+  if (!L.includes(voulue) || voulue === ici || sessionStorage.getItem('langue-vue')) return;
+  sessionStorage.setItem('langue-vue', '1'); // une seule redirection par visite : le retour arrière ne boucle pas
+  const autre = document.querySelector('link[rel="alternate"][hreflang="' + voulue + '"]');
+  if (autre) location.replace(new URL(autre.href).pathname + location.search + location.hash);
+} catch {} })();
+</script>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why the lake is warmer than the air in winter · My Lake">
+<meta property="og:description" content="Water’s heat capacity, huge volume, mixing and stored summer heat: why the lake stays milder than the air in winter, and how to read the gap in the app.">
+<meta property="og:url" content="https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/en/">
+<meta property="og:image" content="https://monlac.ch/blog/img/ia/lacs-chauds-froids.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d4a5c">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../plage/plage.css">
+<link rel="preload" href="../../../fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="../../../spots.js">
+<link rel="preload" href="../../../eau.json" as="fetch" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://monlac.ch/#org","name":"Mon Lac","alternateName":["My Lake","Mein See","Il mio lago"],"url":"https://monlac.ch/","logo":{"@type":"ImageObject","url":"https://monlac.ch/icons/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://monlac.ch/#site","name":"Mon Lac","url":"https://monlac.ch/","inLanguage":["fr-CH","en","de-CH","it-CH"],"publisher":{"@id":"https://monlac.ch/#org"}},{"@type":"BlogPosting","@id":"https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/en/#article","mainEntityOfPage":"https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/en/","url":"https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/en/","headline":"Why the lake is warmer than the air in winter","description":"Water’s heat capacity, huge volume, mixing and stored summer heat: why the lake stays milder than the air in winter, and how to read the gap in the app.","image":{"@type":"ImageObject","url":"https://monlac.ch/blog/img/ia/lacs-chauds-froids.jpg","width":1600,"height":893,"creator":{"@type":"Organization","name":"Mon Lac","url":"https://monlac.ch/"},"creditText":"My Lake","copyrightNotice":"© Mon Lac","license":"https://monlac.ch/images/en/","acquireLicensePage":"https://monlac.ch/images/en/"},"datePublished":"2026-12-12","dateModified":"2026-12-12","inLanguage":"en","author":{"@id":"https://monlac.ch/#org"},"publisher":{"@id":"https://monlac.ch/#org"},"isPartOf":{"@id":"https://monlac.ch/blog/en/#blog"},"about":{"@type":"LakeBodyOfWater","name":"Lac Léman","alternateName":"Lake Geneva","sameAs":"https://www.wikidata.org/wiki/Q6403"},"citation":["https://www.thermdis.eawag.ch/static/templates/files/UtilisationThermique_ARPEA_275_Gaudard.pdf","https://www.thermdis.eawag.ch/static/templates/files/Factsheet_Utilis_Thermique_Eaux_2022_FR.pdf","https://www.bafu.admin.ch/fr/temperature-de-leau-des-lacs","https://alga.hub.inrae.fr/Media/Files/cipel-bulletin_limnologique-2025-1.pdf","https://www.unige.ch/sphn/Publications/ArchivesSciences/AdS%202004-2015/AdS%202012%20Vol%2065%20Fasc%201/065-080_08a_Dao_65.pdf"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Lake","item":"https://monlac.ch/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://monlac.ch/blog/en/"},{"@type":"ListItem","position":3,"name":"Why lake water is warmer than the air in winter","item":"https://monlac.ch/blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/en/"}]}]}</script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1329ae5d379f4f489474d2d6dbb22fbf"}'></script>
+</head>
+<body>
+<header>
+  <div class="haut"><a class="marque" translate="no" href="../../../?lang=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>My Lake</a><nav class="langues" translate="no" aria-label="Language"><a href="../../../blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/" hreflang="fr" lang="fr" title="Français" aria-label="Français">FR</a><a href="../../../blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a><a href="../../../blog/pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver/it/" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a></nav></div>
+  <nav class="ariane" aria-label="Breadcrumb"><a href="../../../?lang=en">My Lake</a> › <a href="../../../blog/en/">Blog</a></nav>
+  <h1>Why lake water is warmer than the air in winter</h1>
+  <p class="releve">By the My Lake team · published <time datetime="2026-12-12">12 December 2026</time></p>
+</header>
+<main class="article">
+  <figure class="une"><picture><source type="image/webp" srcset="../../../blog/img/min/lacs-chauds-froids-640.webp 640w, ../../../blog/img/min/lacs-chauds-froids-1200.webp 1200w, ../../../blog/img/min/lacs-chauds-froids-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 680px"><img class="voile" onload="this.classList.add('ok')" onerror="this.classList.add('ok')" src="../../../blog/img/ia/lacs-chauds-froids.jpg" alt="A wooden thermometer standing in the water, between a sunny lowland lake and a dark mountain lake under snowy peaks" srcset="../../../blog/img/min/lacs-chauds-froids-640.jpg 640w, ../../../blog/img/min/lacs-chauds-froids-1200.jpg 1200w, ../../../blog/img/ia/lacs-chauds-froids.jpg 1600w" sizes="(max-width: 700px) 100vw, 680px" width="1600" height="893" fetchpriority="high"></picture><figcaption>AI-generated illustration</figcaption></figure>
+  <section class="bref" aria-labelledby="bref"><h2 id="bref">In short</h2><p>Water stores heat <strong>far better than air</strong>: Eawag notes that its high heat capacity lets it bank summer warmth and <strong>give it back in winter</strong>. Add a huge volume (89 km³ for Lake Geneva) and mixing that brings up milder water from below: the surface cools slowly, while the air can drop ten degrees overnight. So on a January morning the water is often warmer than the air.</p></section>
+  <h2>Water as a heat battery</h2>
+<p>Physics first: water needs far more energy than air to warm by one degree, and gives as much back as it cools. Eawag, the Swiss federal water research institute, puts it simply: thanks to its high heat capacity, water stores heat very efficiently; surface waters warm in spring and summer and release that heat in winter.</p>
+<p>Another Eawag fact sheet adds that surface water temperature is more stable than air temperature. The air reacts to every cloud; the lake takes its time.</p>
+<h2>Volume changes everything</h2>
+<p>Lake Geneva holds about 89 km³ of water, according to the University of Geneva: the largest lake in western Europe. Cooling such a mass takes weeks of cold, not one frosty night. Small shallow lakes react faster, and some freeze, which is one reason temperatures differ so much between lakes (see <a href="../../../blog/lacs-les-plus-doux-en-hiver/en/">the mildest lakes in winter</a>).</p>
+<h2>Mixing brings the heat up</h2>
+<p>In summer, warm water stays on top, above the thermocline (explained in <a href="../../../blog/stratification-thermocline-lac/en/">thermocline and stratification</a>). In autumn and winter the surface cools, becomes denser and sinks, and less cold water rises in its place. The University of Geneva describes Lake Geneva as nearly uniform in temperature in winter, with full or partial mixing towards late winter (see <a href="../../../blog/brassage-du-lac/en/">lake mixing</a>). This slows the fall of surface temperature.</p>
+<h2>Some orders of magnitude</h2>
+<ul class="liste">
+  <li>Lake Geneva, 0–10 m layer: winter average of 7.24 °C over the 1991–2020 reference period (CIPEL).</li>
+  <li>Winter 2024–25: February average around 7.6 °C in that layer, and winter surface water 0.88 °C above the reference (CIPEL).</li>
+  <li>At the bottom (250–309 m), the reference average is around 5.6 °C (CIPEL).</li>
+  <li>The Federal Office for the Environment publishes Swiss lake temperatures, with data maintained by Eawag; for Lake Geneva the baseline is measured at 90 m on the LéXPLORE platform since 2020.</li>
+</ul>
+<h2>Reading the water–air gap in the app</h2>
+<p>For each beach, the My Lake app shows water at 70 cm depth, computed by Eawag’s Alplakes model, next to air and wind. In winter the gap often favours the water: 7 °C in the lake and 1 °C outside, for example, is nothing unusual (an illustration, not a measurement).</p>
+<p>What it means for you: the water doesn’t feel warm once you’re in, it is still cold for the body. Getting out is the harsh part, when cold air and bise hit wet skin, so check the wind too (see <a href="../../../blog/bise-leman/en/">the bise on Lake Geneva</a>). And if water at 70 cm is a bit warmer than at the edge, that’s normal: very shallow water near shore follows the air faster.</p>
+<h2>In spring it’s the other way round</h2>
+<p>The same inertia works in reverse: in April the air can reach 20 °C while the lake lags far behind, because warming all that water takes weeks. The lake is always a season late, in winter as in spring.</p>
+<p>Water at 70 cm, air, wind and bise right now, beach by beach, are in the <a href="../../../?lang=en">My Lake app</a>.</p>
+  <section class="eau-du-jour" id="eau-du-jour" aria-labelledby="t-eau"><h2 id="t-eau">Lake Geneva’s water right now</h2>
+    <p id="eau-live">Each beach’s water temperature is in <a href="../../../?lang=en">the My Lake app</a>, updated every three hours.</p></section>
+  <section class="sources" aria-labelledby="t-sources"><h2 id="t-sources">Sources</h2><ul>
+    <li><a href="https://www.thermdis.eawag.ch/static/templates/files/UtilisationThermique_ARPEA_275_Gaudard.pdf">Eawag (Gaudard, Schmid, Wüest), « Utilisation thermique des lacs », ARPEA n° 275</a></li>
+    <li><a href="https://www.thermdis.eawag.ch/static/templates/files/Factsheet_Utilis_Thermique_Eaux_2022_FR.pdf">Eawag, fiche « Utilisation thermique des eaux » (2022)</a></li>
+    <li><a href="https://www.bafu.admin.ch/fr/temperature-de-leau-des-lacs">Office fédéral de l’environnement OFEV, « Température de l’eau des lacs »</a></li>
+    <li><a href="https://alga.hub.inrae.fr/Media/Files/cipel-bulletin_limnologique-2025-1.pdf">CIPEL, bulletin limnologique hiver 2025</a></li>
+    <li><a href="https://www.unige.ch/sphn/Publications/ArchivesSciences/AdS%202004-2015/AdS%202012%20Vol%2065%20Fasc%201/065-080_08a_Dao_65.pdf">Université de Genève, Archives des Sciences vol. 65 (2012), cycle thermique du Léman</a></li>
+  </ul></section>
+  <a class="bouton" href="../../../?lang=en">See the lake today</a>
+</main>
+<footer class="pied">
+  <span>Weather <a href="https://open-meteo.com">Open-Meteo</a> · water at 70 cm: <a href="https://www.alplakes.eawag.ch">Alplakes, Eawag</a> (CC BY 4.0), model updated every 3 h.<br>For guidance only: the lake always has the last word.<br>No account, no cookies. Anonymous audience measurement, cookie-free.</span>
+  <div class="liens"><a href="../../../presentation/en/">About</a><a href="../../../plage/en/">All beaches</a><a href="../../../blog/en/">Blog</a><a href="../../../confidentialite/en/">Privacy</a></div>
+</footer>
+<script type="module">
+// Écart de température du moment, depuis le même fichier que l'app ; le texte de repli reste si le réseau manque.
+import { SPOTS, valeurProche } from '../../../spots.js';
+const d = await fetch('../../../eau.json').then((x) => x.json()).catch(() => null);
+// Les plages du lac dont parle l'article (le Léman par défaut).
+const v = SPOTS.filter((s) => ["leman"].includes(s.lac ?? 'leman')).map((s) => [s, valeurProche(d?.spots?.[s.id])]).filter(([, t]) => t != null).sort((a, b) => a[1] - b[1]);
+if (v.length && v[0][1] === v.at(-1)[1] && false) document.getElementById('eau-live').innerHTML = "".replace('§T', v[0][1].toFixed(1) + ' °C');
+else if (v.length) {
+  const f = ([s, t]) => ({ t: t.toFixed(1) + ' °C', a: '<a href="../../../plage/' + s.id + '/en/">' + s.nom + '</a>' });
+  document.getElementById('eau-live').innerHTML = "Right now, the water ranges from <strong>§F</strong> at §FA to <strong>§C</strong> at §CA, 70 cm below the surface. Each beach’s details are in <a href=\"../../../?lang=en\">the app</a>."
+    .replace('§FA', f(v[0]).a).replace('§F', f(v[0]).t).replace('§CA', f(v.at(-1)).a).replace('§C', f(v.at(-1)).t);
+}
+</script>
+</body>
+</html>
