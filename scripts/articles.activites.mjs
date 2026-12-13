@@ -43,7 +43,7 @@ const FIN_SANTE = {
 // slug, image attendue, textes alternatifs, sources, santé, puis { fr: { titre, h1, desc, bref, s: [[h2, html], …] }, … } ; s peut être une fonction de la langue.
 const A = (slug, img, altIA, sources, sante, t) => {
   const a = { slug, sante, img, altIA, sources };
-  for (const L of LS) { const { s, ...x } = t[L]; a[L] = { ...x, html: () => `${s.map(([h, p]) => `<h2>${h}</h2>\n${p}`).join('\n')}\n${(sante ? FIN_SANTE : FIN)[L]}` }; }
+  for (const L of LS) { const { s, ...x } = t[L]; a[L] = { ...x, html: () => `${s.map(([h, ...p]) => `<h2>${h}</h2>\n${p.join('\n')}`).join('\n')}\n${(sante ? FIN_SANTE : FIN)[L]}` }; }
   return a;
 };
 

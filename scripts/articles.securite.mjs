@@ -21,7 +21,7 @@ const LEGENDE = { fr: 'Illustration générée par IA', en: 'AI-generated illust
 // slug, nom de l'image attendue, textes alternatifs [fr, en, de, it], sources, puis les quatre langues { titre, h1, desc, bref, s: [[titre de section, html], …] }.
 const A = (slug, img, altIA, sources, t) => {
   const a = { slug, sante: true, img, altIA, sources };
-  for (const L of ['fr', 'en', 'de', 'it']) { const { s, ...x } = t[L]; a[L] = { ...x, html: () => `${s.map(([h, p]) => `<h2>${h}</h2>\n${p}`).join('\n')}\n${FIN[L]}` }; }
+  for (const L of ['fr', 'en', 'de', 'it']) { const { s, ...x } = t[L]; a[L] = { ...x, html: () => `${s.map(([h, ...p]) => `<h2>${h}</h2>\n${p.join('\n')}`).join('\n')}\n${FIN[L]}` }; }
   return a;
 };
 
