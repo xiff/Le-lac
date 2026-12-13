@@ -12,7 +12,7 @@ const FIN = {
 const P = (...t) => t.map((x) => `<p>${x}</p>`).join('\n'), UL = (...t) => `<ul class="liste">\n${t.map((x) => `  <li>${x}</li>`).join('\n')}\n</ul>`;
 const A = (slug, img, altIA, sources, t, sante = false) => {
   const a = { slug, sante, img, altIA, sources };
-  for (const L of ['fr', 'en', 'de', 'it']) { const { s, ...x } = t[L]; a[L] = { ...x, html: () => `${s.map(([h, p]) => `<h2>${h}</h2>\n${p}`).join('\n')}\n${FIN[L]}` }; }
+  for (const L of ['fr', 'en', 'de', 'it']) { const { s, ...x } = t[L]; a[L] = { ...x, html: () => `${s.map(([h, ...p]) => `<h2>${h}</h2>\n${p.join('\n')}`).join('\n')}\n${FIN[L]}` }; }
   return a;
 };
 const MZ_GEL = ['MétéoSuisse, « Gel complet des lacs suisses (Seegfrörnen) »', 'https://www.meteosuisse.admin.ch/meteo/meteo-et-climat-de-a-a-z/gel-complet-des-lacs-suisses.html'];
