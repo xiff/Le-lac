@@ -126,7 +126,7 @@ export function article(a, L = 'fr') {
 </header>
 <main class="article">
   ${figure(a, a.alt[L], credit, r, 'une')}
-  <section class="bref" aria-labelledby="bref"><h2 id="bref">${t.bref}</h2><p>${c.bref}</p></section>
+  <section class="bref" aria-labelledby="bref"><h2 id="bref">${t.bref}</h2><p>${liens(c.bref, L, r)}</p></section>
 ${a.seconde ? `  ${figure(a.seconde, a.seconde.alt[L], a.seconde.credit[L], r)}
 ` : ''}  ${liens(c.html(L).trim(), L, r)}
   <section class="eau-du-jour" id="eau-du-jour" aria-labelledby="t-eau"><h2 id="t-eau">${c.eauTitre ?? t.eau}</h2>
