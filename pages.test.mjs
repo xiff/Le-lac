@@ -10,7 +10,7 @@ test('page de plage : titre, adresse canonique, voisines et données structurée
   assert.match(h, /href="\.\.\/lausanne-ouchy\/"/); // la plus proche figure parmi les voisines
   assert.equal((h.match(/data-eau=/g) || []).length, 4);
   assert.match(h, /"@type":"Beach"/);
-  assert.match(h, /href="\.\.\/\.\.\/\?lang=fr&plage=lausanne-vidy"/);
+  assert.match(h, /href="\.\.\/\.\.\/\?lang=fr#plage=lausanne-vidy"/);
 });
 
 test('page de plage en anglais : chemins un niveau plus bas, hreflang réciproques', () => {
@@ -20,7 +20,7 @@ test('page de plage en anglais : chemins un niveau plus bas, hreflang réciproqu
   assert.match(h, /rel="canonical" href="https:\/\/monlac\.ch\/plage\/lausanne-vidy\/en\/"/);
   assert.match(h, /hreflang="fr" href="https:\/\/monlac\.ch\/plage\/lausanne-vidy\/"/);
   assert.match(h, /href="\.\.\/\.\.\/lausanne-ouchy\/en\/"/);
-  assert.match(h, /href="\.\.\/\.\.\/\.\.\/\?lang=en&plage=lausanne-vidy"/);
+  assert.match(h, /href="\.\.\/\.\.\/\.\.\/\?lang=en#plage=lausanne-vidy"/);
   assert.match(h, /src="\.\.\/\.\.\/plage\.js"/);
   assert.match(page(vidy), /hreflang="en" href="https:\/\/monlac\.ch\/plage\/lausanne-vidy\/en\/"/);
 });

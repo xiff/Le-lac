@@ -131,7 +131,7 @@ export function page(s, langue = 'fr') {
   const L = LACS[lacDe(s)], lac = nomLac(lacDe(s), langue);
   const titre = t.titre(s.nom), mat = matin(s, langue), desc = (mat ? `${s.nom}${langue === 'fr' ? ' : ' : ': '}${mat.deg} ${{ fr: 'ce matin', en: 'this morning', de: 'heute Morgen', it: 'stamattina' }[langue]}. ` : '') + t.desc(s.nom, region, lac); // le chiffre du jour en tête de l'extrait Google
   const ld = { '@context': 'https://schema.org', '@type': 'Beach', name: s.nom, url, geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lon }, containedInPlace: { '@type': 'LakeBodyOfWater', name: lac } };
-  const app = `${r}../../?lang=${langue}&plage=${s.id}`;
+  const app = `${r}../../?lang=${langue}#plage=${s.id}`;
   return `<!doctype html>
 <html lang="${langue}">
 <head>
