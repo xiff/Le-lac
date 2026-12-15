@@ -3,3 +3,6 @@ android/app-release*
 android/app/
 android/build/
 .taste-skill/
+social/out/
+social/.rendu.html
+monlac-reseaux-*.zip
