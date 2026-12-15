@@ -217,7 +217,7 @@ ${h.listeLieux((x) => x.zone === 'evian', L)}
 <h2>Was kann man auf der französischen Seite auf dem Wasser machen?</h2>
 ${h.listeLoc(['paddle', 'kayak', 'pedalo', 'bateau', 'wakeboard', 'wakesurf', 'ski', 'wing'], L, (l) => h.SPOTS.find((s) => s.id === l.spot)?.region === 'Rive française')}
 <h2>Wie prüft man die Wasserqualität?</h2>
-<p>Für die französischen Badeplätze hat die App keine aktuelle Analyse: Sie verweist auf die Badeplatzkarte der CIPEL. Siehe <a href="{blog:qualite-eau-baignade-leman}">wie man die Wasserqualität prüft</a>. Die Tagestemperatur jedes Badeplatzes steht in der <a href="{app}">App</a>.</p>`,
+<p>Für die französischen Badeplätze hat die App keine aktuelle Analyse: Sie verweist auf die Badeplatzkarte der CIPEL. Die offiziellen Resultate, Badeplatz für Badeplatz, stammen von der regionalen Gesundheitsagentur (ARS) Auvergne-Rhône-Alpes: In der Sommersaison lässt sie das Wasser 10 bis 20 Tage vor der Eröffnung und danach alle zwei Wochen untersuchen; die Resultate hängen vor Ort aus und stehen auf der <a href="https://baignades.sante.gouv.fr">Website «Baignades» des französischen Gesundheitsministeriums</a>. Siehe <a href="{blog:qualite-eau-baignade-leman}">wie man die Wasserqualität prüft</a>. Die Tagestemperatur jedes Badeplatzes steht in der <a href="{app}">App</a>.</p>`,
   },
   'choc-thermique-eau-froide': {
     titre: 'Kälteschock: die ersten 90 Sekunden im kalten Wasser des Genfersees',
@@ -253,10 +253,10 @@ ${h.listeLoc(['paddle', 'kayak', 'pedalo', 'bateau', 'wakeboard', 'wakesurf', 's
 <h2>Was trägt man im kalten Wasser?</h2>
 <ul class="liste">
   <li><strong>Einen bequemen Badeanzug oder eine Badehose</strong>, oder einen Anzug, wenn man länger schwimmen will.</li>
-  <li><strong>Eine Mütze</strong> aus Silikon oder Neopren: Die Schweizerische Lebensrettungs-Gesellschaft empfiehlt, eine Mütze zu tragen und den Kopf über Wasser zu halten.</li>
+  <li><strong>Eine Mütze</strong>: Die Schweizerische Lebensrettungs-Gesellschaft empfiehlt, eine zu tragen und den Kopf über Wasser zu halten. Badekappe, Neoprenmütze oder einfache Wintermütze: Ihr Merkblatt zum kalten Wasser lässt alle drei gelten.</li>
   <li><strong>Neopren-Schuhe</strong>: Die Füsse leiden schnell unter der Kälte, und die Kiesel des Genfersees verzeihen nichts.</li>
   <li><strong>Neopren-Handschuhe</strong>, wenn die Hände taub werden; je dicker, desto besser der Schutz, aber desto weniger Geschick in den Fingern. Die Outdoor Swimming Society nennt sie zusammen mit den Schuhen unter den nützlichen Winterzubehörteilen.</li>
-  <li><strong>Eine farbige Schwimmboje</strong>: Die Beratungsstelle für Unfallverhütung (BFU) empfiehlt sie im Freiwasser, um gesehen zu werden und sich bei Bedarf festhalten zu können.</li>
+  <li><strong>Eine farbige Schwimmboje</strong>: Die Beratungsstelle für Unfallverhütung (BFU) empfiehlt sie im Freiwasser, um gesehen zu werden und sich bei Bedarf darauf abstützen zu können. Ein aufgeblasener Trockensack erfüllt denselben Zweck; die SLRG nennt auch die Schwimmweste.</li>
 </ul>
 <h2>Was braucht man für den Ausstieg?</h2>
 <ul class="liste">

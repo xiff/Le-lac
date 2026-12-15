@@ -217,7 +217,7 @@ ${h.listeLieux((x) => x.zone === 'evian', L)}
 <h2>Cosa fare sull’acqua sul lato francese?</h2>
 ${h.listeLoc(['paddle', 'kayak', 'pedalo', 'bateau', 'wakeboard', 'wakesurf', 'ski', 'wing'], L, (l) => h.SPOTS.find((s) => s.id === l.spot)?.region === 'Rive française')}
 <h2>Come verificare la qualità dell’acqua?</h2>
-<p>Per le spiagge francesi, l’app non ha un’analisi recente: rimanda alla mappa delle spiagge della CIPEL. Vedi <a href="{blog:qualite-eau-baignade-leman}">come verificare la qualità dell’acqua</a>. La temperatura del giorno di ogni spiaggia è nell’<a href="{app}">app</a>.</p>`,
+<p>Per le spiagge francesi, l’app non ha un’analisi recente: rimanda alla mappa delle spiagge della CIPEL. I risultati ufficiali, spiaggia per spiaggia, sono quelli dell’Agenzia regionale di sanità (ARS) Auvergne-Rhône-Alpes: nella stagione estiva fa analizzare l’acqua 10-20 giorni prima dell’apertura, poi ogni due settimane, e pubblica i risultati sul posto e sul <a href="https://baignades.sante.gouv.fr">sito Baignades del Ministero della Salute francese</a>. Vedi <a href="{blog:qualite-eau-baignade-leman}">come verificare la qualità dell’acqua</a>. La temperatura del giorno di ogni spiaggia è nell’<a href="{app}">app</a>.</p>`,
   },
   'choc-thermique-eau-froide': {
     titre: 'Shock da freddo: i primi 90 secondi nell’acqua fredda del Lemano',
@@ -253,10 +253,10 @@ ${h.listeLoc(['paddle', 'kayak', 'pedalo', 'bateau', 'wakeboard', 'wakesurf', 's
 <h2>Cosa indossare in acqua fredda?</h2>
 <ul class="liste">
   <li><strong>Un costume comodo</strong>, o una muta se si vuole nuotare più a lungo.</li>
-  <li><strong>Una cuffia</strong> in silicone o in neoprene: la Società svizzera di salvataggio raccomanda di indossare una cuffia e di tenere la testa fuori dall’acqua.</li>
+  <li><strong>Una cuffia</strong>: la Società svizzera di salvataggio raccomanda di indossarne una e di tenere la testa fuori dall’acqua. Cuffia da nuoto, cuffia in neoprene o un semplice berretto di lana: la sua scheda sull’acqua fredda li accetta tutti e tre.</li>
   <li><strong>Scarpette in neoprene</strong>: i piedi soffrono presto il freddo, e i ciottoli del Lemano non perdonano.</li>
   <li><strong>Guanti in neoprene</strong> se le mani si intorpidiscono; più sono spessi, più proteggono, ma più le dita perdono agilità. L’Outdoor Swimming Society li cita insieme alle scarpette tra gli accessori invernali utili.</li>
-  <li><strong>Una boa da nuoto</strong> colorata: l’Ufficio prevenzione infortuni (UPI) la raccomanda in acque libere, per essere visti e potersi aggrappare in caso di bisogno.</li>
+  <li><strong>Una boa da nuoto</strong> colorata: l’Ufficio prevenzione infortuni (UPI) la raccomanda in acque libere, per essere visti e potervisi appoggiare in caso di bisogno. Una sacca stagna gonfiata svolge lo stesso ruolo; la SSS cita anche il giubbotto da nuoto.</li>
 </ul>
 <h2>Cosa prevedere per l’uscita dall’acqua?</h2>
 <ul class="liste">

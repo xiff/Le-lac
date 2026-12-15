@@ -130,7 +130,7 @@ const CIPEL = ['CIPEL, carte des plages', 'https://www.cipel.org/carte-des-plage
 const GE_QUALITE = ['Canton de Genève, qualité de l’eau de baignade', 'https://www.ge.ch/plages-lieux-baignade-eaux-vives-geneve/qualite-eau-baignade'];
 const GE_FAQ = ['Canton de Genève, questions sur la qualité sanitaire de l’eau de baignade', 'https://www.ge.ch/node/39189'];
 const SITG = ['SITG, plages et qualité des eaux de baignade (opendata.swiss)', 'https://opendata.swiss/fr/dataset?q=ECO_PLAGES'];
-const BPA = ['BPA, une bouée de natation peut sauver une vie', 'https://www.bfu.ch/media/gdkcesaq/baignade-en-eaux-libres-une-bouee-de-natation-peut-sauver-une-vie.pdf'];
+const BPA = ['BPA, « Jamais sans bouée dans les lacs et les rivières » (communiqué, 9 juin 2026)', 'https://www.bfu.ch/media/beegi2ys/nageur_euses-40-pour-cent-n-ont-pas-d-aide-a-la-flottaison-jamais-sans-bouee-dans-les-lacs-et-les-rivieres.pdf'];
 const RNLI = ['RNLI, « Float to live » : le choc du froid', 'https://rnli.org/news-and-media/2017/may/25/rnli-says-fight-your-instincts-not-the-water-to-help-stay-alive'];
 const PORTSMOUTH = ['Université de Portsmouth, Float to Live en eau libre', 'https://www.port.ac.uk/news-events-and-blogs/news/inexperienced-water-users-can-float-to-live-in-open-water-conditions'];
 const OSS_KIT = ['Outdoor Swimming Society, équipement d’hiver', 'https://www.outdoorswimmingsociety.com/swim-accessories-winter/'];
@@ -142,7 +142,7 @@ const GE_NAV = ['Canton de Genève, ski nautique, wakeboard et wakesurf', 'https
 export const ARTICLES = [
   {
     slug: 'bain-d-hiver-leman', sante: true, publie: '2026-11-06', modifie: '2026-11-06', ...IMG.coupeDepart,
-    sources: [SSS, ['BPA, une bouée de natation peut sauver une vie', 'https://www.bfu.ch/media/gdkcesaq/baignade-en-eaux-libres-une-bouee-de-natation-peut-sauver-une-vie.pdf'],
+    sources: [SSS, ['BPA, « Jamais sans bouée dans les lacs et les rivières » (communiqué, 9 juin 2026)', 'https://www.bfu.ch/media/beegi2ys/nageur_euses-40-pour-cent-n-ont-pas-d-aide-a-la-flottaison-jamais-sans-bouee-dans-les-lacs-et-les-rivieres.pdf'],
       ['Bains des Rives, Lausanne (loisirs.ch)', 'https://www.loisirs.ch/activite/bains-des-rives-a-lausanne-sauna/'], ['Sauna Boats Genève', 'https://saunaboat-geneve.ch/fr/'], ALPLAKES],
     fr: {
       titre: 'Bain d’hiver dans le Léman : bien débuter à Genève et Lausanne',
@@ -574,7 +574,7 @@ ${listeLieux(() => true, L)}
   },
   {
     slug: 'plages-leman-rive-francaise', publie: '2026-11-05', modifie: '2026-11-08', ...IMG.yvoire,
-    sources: [ALPLAKES, CIPEL, ['Haute-Savoie Mont-Blanc Tourisme', 'https://hautesavoiemontblanc-tourisme.com']],
+    sources: [ALPLAKES, CIPEL, ['ARS Auvergne-Rhône-Alpes, « Le contrôle sanitaire des eaux de baignade »', 'https://www.auvergne-rhone-alpes.ars.sante.fr/le-controle-sanitaire-des-eaux-de-baignade-mene-par-lars-auvergne-rhone-alpes'], ['Ministère de la Santé, Baignades', 'https://baignades.sante.gouv.fr'], ['Haute-Savoie Mont-Blanc Tourisme', 'https://hautesavoiemontblanc-tourisme.com']],
     fr: {
       titre: 'Plages du Léman côté français : d’Évian à Chens-sur-Léman',
       h1: 'Les plages du Léman côté français, d’Évian à Chens-sur-Léman',
@@ -588,7 +588,7 @@ ${listeLieux((x) => x.zone === 'evian', L)}
 <h2>Que faire sur l’eau côté français ?</h2>
 ${listeLoc(['paddle', 'kayak', 'pedalo', 'bateau', 'wakeboard', 'wakesurf', 'ski', 'wing'], L, (l) => SPOTS.find((s) => s.id === l.spot)?.region === 'Rive française')}
 <h2>Comment vérifier la qualité de l’eau ?</h2>
-<p>Pour les plages françaises, l’app n’a pas d’analyse récente : elle renvoie vers la carte des plages de la CIPEL. Voir <a href="{blog:qualite-eau-baignade-leman}">comment vérifier la qualité de l’eau</a>. La température du jour de chaque plage est dans l’<a href="{app}">app</a>.</p>`,
+<p>Pour les plages françaises, l’app n’a pas d’analyse récente : elle renvoie vers la carte des plages de la CIPEL. Les résultats officiels, plage par plage, sont ceux de l’Agence régionale de santé (ARS) Auvergne-Rhône-Alpes : en saison d’été, elle fait analyser l’eau une première fois 10 à 20 jours avant l’ouverture, puis toutes les deux semaines, et publie les résultats sur place et sur le <a href="https://baignades.sante.gouv.fr">site Baignades du ministère de la Santé</a>. Voir <a href="{blog:qualite-eau-baignade-leman}">comment vérifier la qualité de l’eau</a>. La température du jour de chaque plage est dans l’<a href="{app}">app</a>.</p>`,
     },
     en: {
       titre: 'Lake Geneva beaches on the French side: from Évian to Chens-sur-Léman',
@@ -603,7 +603,7 @@ ${listeLieux((x) => x.zone === 'evian', L)}
 <h2>What is there to do on the water on the French side?</h2>
 ${listeLoc(['paddle', 'kayak', 'pedalo', 'bateau', 'wakeboard', 'wakesurf', 'ski', 'wing'], L, (l) => SPOTS.find((s) => s.id === l.spot)?.region === 'Rive française')}
 <h2>How do you check the water quality?</h2>
-<p>For French beaches, the app has no recent test results: it links to CIPEL’s beach map. See <a href="{blog:qualite-eau-baignade-leman}">how to check water quality</a>. Today’s temperature for each beach is in the <a href="{app}">app</a>.</p>`,
+<p>For French beaches, the app has no recent test results: it links to CIPEL’s beach map. The official results, beach by beach, come from the Auvergne-Rhône-Alpes regional health agency (ARS): during the summer season it has the water tested 10 to 20 days before opening, then every two weeks, and posts the results on site and on the <a href="https://baignades.sante.gouv.fr">French Health Ministry’s Baignades website</a>. See <a href="{blog:qualite-eau-baignade-leman}">how to check water quality</a>. Today’s temperature for each beach is in the <a href="{app}">app</a>.</p>`,
     },
   },
   {
@@ -672,10 +672,10 @@ ${listeLoc(['paddle', 'kayak', 'pedalo', 'bateau', 'wakeboard', 'wakesurf', 'ski
 <h2>Que porter dans l’eau froide ?</h2>
 <ul class="liste">
   <li><strong>Un maillot confortable</strong>, ou une combinaison si l’on veut nager plus longtemps.</li>
-  <li><strong>Un bonnet</strong> en silicone ou en néoprène : la Société Suisse de Sauvetage recommande de porter un bonnet et de garder la tête hors de l’eau.</li>
+  <li><strong>Un bonnet</strong> : la Société Suisse de Sauvetage recommande d’en porter un et de garder la tête hors de l’eau. Bonnet de bain, bonnet en néoprène ou simple bonnet d’hiver : sa fiche sur l’eau froide accepte les trois.</li>
   <li><strong>Des chaussons en néoprène</strong> : les pieds souffrent vite du froid, et les galets du Léman ne pardonnent pas.</li>
   <li><strong>Des gants en néoprène</strong> si les mains engourdissent ; plus ils sont épais, plus ils protègent, mais plus les doigts perdent en agilité. L’Outdoor Swimming Society les cite avec les chaussons parmi les accessoires d’hiver utiles.</li>
-  <li><strong>Une bouée de natation</strong> colorée : le Bureau de prévention des accidents (BPA) la recommande en eau libre, pour être vu et pouvoir se tenir en cas de besoin.</li>
+  <li><strong>Une bouée de natation</strong> colorée : le Bureau de prévention des accidents (BPA) la recommande en eau libre, pour être vu et pouvoir s’y appuyer en cas de besoin. Un sac étanche gonflé joue le même rôle ; la SSS cite aussi le gilet de natation.</li>
 </ul>
 <h2>Que prévoir pour la sortie de l’eau ?</h2>
 <ul class="liste">
@@ -699,10 +699,10 @@ ${listeLoc(['paddle', 'kayak', 'pedalo', 'bateau', 'wakeboard', 'wakesurf', 'ski
 <h2>What should you wear in cold water?</h2>
 <ul class="liste">
   <li><strong>A comfortable swimsuit</strong>, or a wetsuit if you want to swim longer.</li>
-  <li><strong>A cap</strong>, silicone or neoprene: the Swiss Lifesaving Society advises wearing a cap and keeping your head out of the water.</li>
+  <li><strong>A cap</strong>: the Swiss Lifesaving Society advises wearing one and keeping your head out of the water. Swim cap, neoprene cap or an ordinary woolly hat: its cold-water sheet accepts all three.</li>
   <li><strong>Neoprene socks</strong>: feet feel the cold fast, and Lake Geneva’s pebbles are unforgiving.</li>
   <li><strong>Neoprene gloves</strong> if your hands go numb; thicker means warmer but less dexterity. The Outdoor Swimming Society lists them, with socks, among useful winter accessories.</li>
-  <li><strong>A brightly coloured swim buoy</strong>: the Swiss Council for Accident Prevention (BFU) recommends one in open water, to be seen and to hold on to if needed.</li>
+  <li><strong>A brightly coloured swim buoy</strong>: the Swiss Council for Accident Prevention (BFU) recommends one in open water, to be seen and to lean on if needed. An inflated dry bag does the same job; the Lifesaving Society also mentions a swim vest.</li>
 </ul>
 <h2>What do you need for getting out?</h2>
 <ul class="liste">
@@ -795,14 +795,14 @@ const DATES = {
   'bain-d-hiver-zurich': ['2026-11-02', '2026-12-01'], 'plages-lac-lucerne': ['2026-11-03', '2026-11-13'],
   'temperature-lac-thoune': ['2026-11-03'], 'kitesurf-windsurf-wingfoil-leman': ['2026-11-03', '2026-11-17'],
   'plages-lac-gruyere': ['2026-11-04', '2026-11-13'], 'temperature-lac-gruyere': ['2026-11-04'],
-  'plages-lac-zoug': ['2026-11-04', '2026-11-13'], 'materiel-bain-d-hiver': ['2026-11-05', '2026-11-08'],
+  'plages-lac-zoug': ['2026-11-04', '2026-11-13'], 'materiel-bain-d-hiver': ['2026-11-05', '2026-12-15'],
   'plages-lac-brienz': ['2026-11-05', '2026-11-13'], 'saunas-lac-de-zurich': ['2026-11-05', '2026-12-01'],
   'plages-lac-bret': ['2026-11-05', '2026-11-13'], 'temperature-lac-leman': ['2026-11-06'],
   'temperature-lac-constance': ['2026-11-06'], 'plages-lac-hallwil': ['2026-11-06', '2026-11-13'],
-  'plages-leman-rive-francaise': ['2026-11-07', '2026-11-10'], 'plages-lac-sion': ['2026-11-07', '2026-11-13'],
+  'plages-leman-rive-francaise': ['2026-11-07', '2026-12-15'], 'plages-lac-sion': ['2026-11-07', '2026-11-13'],
   'temperature-lac-joux': ['2026-11-07', '2026-11-24'], 'plages-lac-aegeri': ['2026-11-07', '2026-11-13'],
   'wakeboard-wakesurf-ski-nautique-leman': ['2026-11-08', '2026-12-08'], 'plages-lac-greifensee': ['2026-11-08', '2026-11-13'],
-  'saunas-flottants-bateaux-saunas-suisse': ['2026-11-08'], 'qualite-eau-baignade-leman': ['2026-11-09', '2026-12-08'],
+  'saunas-flottants-bateaux-saunas-suisse': ['2026-11-08', '2026-12-15'], 'qualite-eau-baignade-leman': ['2026-11-09', '2026-12-08'],
   'plages-lac-sarnen': ['2026-11-09', '2026-11-13'], 'temperature-lac-majeur': ['2026-11-09'],
   'plages-lac-silvaplana': ['2026-11-10', '2026-11-13'], 'afterdrop-se-rechauffer': ['2026-11-10', '2026-11-12'],
   'plages-lac-brenets': ['2026-11-10'], 'temperature-lac-lucerne': ['2026-11-10', '2026-11-24'],
