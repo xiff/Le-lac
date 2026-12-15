@@ -2,7 +2,8 @@
 
 - [ ] **Affiliation** : contacter tous les endroits proposés dans l’app (bars et restos de `lieux.js`,
   loueurs, écoles et saunas de `locations.js`) pour leur proposer un programme d’affiliation.
-- [ ] **Routine réseaux sociaux** (à préparer, puis à automatiser si on le souhaite) : une tâche planifiée qui prépare les publications du jour, sur le modèle de la routine hebdomadaire des articles.
+- [ ] **Réseaux sociaux : voir `social/PLAN.md`** (Instagram + TikTok via WoopSocial, décidé le 15 décembre 2026). Ancienne note :
+  **Routine réseaux sociaux** (à préparer, puis à automatiser si on le souhaite) : une tâche planifiée qui prépare les publications du jour, sur le modèle de la routine hebdomadaire des articles.
   - [ ] **Choisir les réseaux et le ton** : quels comptes (Instagram, Facebook, LinkedIn, X, Threads, Mastodon, Bluesky…), dans quelles langues, à quelle fréquence ; même voix que le site (« nous », sans alarmisme, sans fausse fraîcheur ni chiffre inventé).
   - [ ] **Étape 1, préparer sans publier** : chaque jour, un brouillon par réseau et par langue, déposé dans un fichier du dépôt (`social/AAAA-MM-JJ.md`) ou envoyé par message, que l’humain relit et publie à la main. Matière : l’article du jour du blog (lien, une phrase, l’image IA), l’eau la plus chaude et la plus froide du matin (`eau-jour.json`), le bain d’hiver du jour en saison froide. Rien de publié sans relecture. Le skill `social-media-skills` (légendes, hooks, planning) peut servir de base.
   - [ ] **Étape 2, publier automatiquement (optionnel)** : seulement après quelques semaines de brouillons relus. Demande des clés d’API par réseau (`request_credential`, jamais dans le chat), un compte professionnel pour Instagram et Facebook, et les règles de chaque réseau (publication automatisée, mention d’image générée par IA). Publier uniquement ce qui est factuel et vérifiable ; couper la routine dès qu’un doute apparaît.
