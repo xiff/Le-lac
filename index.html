@@ -471,8 +471,8 @@ sel.value = SPOTS.findIndex((s) => s.id === 'bains-des-paquis'); // plage par d�
 // Plage mémorisée par identifiant ; l'ancienne version stockait un index dans une liste de 7 plages.
 const ANCIENS = ['bains-des-paquis', 'geneve-plage', 'baby-plage', 'nyon', 'lausanne-vidy', 'vevey', 'evian'];
 try {
-  // ?plage=lausanne-vidy (liens de la page de présentation) l'emporte sur la plage mémorisée.
-  const id = new URLSearchParams(location.search).get('plage') ?? localStorage.getItem('plage') ?? ANCIENS[localStorage.getItem('spot')];
+  // #plage=lausanne-vidy (pages de plage ; dans le fragment pour ne pas créer d'URL en double pour Google) ou l'ancien ?plage= l'emporte sur la plage mémorisée.
+  const id = new URLSearchParams(location.hash.slice(1)).get('plage') ?? new URLSearchParams(location.search).get('plage') ?? localStorage.getItem('plage') ?? ANCIENS[localStorage.getItem('spot')];
   const i = SPOTS.findIndex((s) => s.id === id); if (i >= 0) sel.value = i;
 } catch {}
 // Avis propre à une plage (sources officielles) : aujourd'hui seulement le lac de Bret, dont la baignade pourrait être interdite au nord.
