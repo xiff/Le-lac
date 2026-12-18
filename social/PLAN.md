@@ -1,6 +1,6 @@
 # Réseaux sociaux Mon Lac : principe, plan et choses à faire
 
-Mis à jour le 15 décembre 2026. Stratégie détaillée (doc partagé) : https://claude.ai/artifact/DReeKT287D5GDLrC7amy5u
+Mis à jour le 18 décembre 2026. Stratégie détaillée (doc partagé) : https://claude.ai/artifact/DReeKT287D5GDLrC7amy5u
 
 ## Le principe
 
@@ -8,8 +8,21 @@ Instagram et TikTok ont **un seul but** : amener des baigneurs à ouvrir monlac.
 
 - **Le moteur** : la donnée que personne d'autre n'a. L'eau de chaque plage toutes les 3 h (modèle Alplakes, Eawag), publiée chaque matin en story « L'eau ce matin ».
 - **Le complément** : 3 carrousels par semaine, tirés des articles du blog déjà vérifiés et sourcés (387 articles).
-- **Zéro geste quotidien pour l'éditeur** : tout est généré par `scripts/social.mjs` et publié par **WoopSocial**, piloté par une tâche planifiée.
+- **On ne publie pas en automatique au départ.** Claude prépare tout (`scripts/social.mjs`) et le dépose en **brouillon** dans WoopSocial ; l'éditeur relit et publie. L'automatique viendra seulement après quelques semaines sans correction (voir « Les deux phases »).
 - **Un seul jeu d'images pour les deux réseaux** : les carrousels 1080 × 1350 passent tels quels en mode photo sur TikTok.
+
+## Les deux phases
+
+Publier en automatique dès le premier jour, sur des comptes neufs, est déconseillé : une erreur part en ligne sans que personne ne l'ait vue, les réseaux surveillent de près les comptes neufs qui publient par robot, et on n'a encore aucune idée de ce qui marche.
+
+| | Phase 1 : brouillons relus | Phase 2 : publication programmée |
+| --- | --- | --- |
+| Quand | Les 4 premières semaines au moins | Seulement après accord explicite de l'éditeur |
+| Claude | Génère les visuels et crée les posts en **brouillon** dans WoopSocial (TikTok : envoi dans la boîte de réception de l'appli, à finir à la main) | Crée les posts **programmés** à l'heure prévue |
+| Éditeur | Relit, corrige si besoin, publie (environ 5 minutes par jour) | Jette un œil une fois par semaine |
+| Pour passer à la suite | Deux semaines d'affilée sans correction de fond | — |
+
+La story quotidienne « L'eau ce matin » reste en phase 1 plus longtemps si besoin : c'est elle qui porte des chiffres du jour.
 
 ## Ce que l'éditeur doit faire (une seule fois, environ 25 minutes)
 
@@ -23,25 +36,20 @@ Personne d'autre ne peut faire ces étapes : elles demandent ton téléphone, to
   - lien `monlac.ch` ;
   - phrase « L'eau de 220 plages suisses, toutes les 3 h ».
 - [ ] **WoopSocial**
-  - Créer un compte sur WoopSocial.
-  - Y **connecter Instagram et TikTok** : c'est toi qui dois donner l'accès sur chaque réseau.
-  - Générer une **clé d'API** dans WoopSocial.
-- [ ] **Dire « c'est prêt » à Claude.** La clé se transmet par le formulaire sécurisé que Claude ouvre, **jamais dans le chat**.
+  - [x] Créer un compte sur WoopSocial et le relier à Claude (connecteur MCP, pas de clé d'API à transmettre). Fait le 18 décembre 2026.
+  - [ ] Y **connecter Instagram et TikTok** : c'est toi qui dois donner l'accès sur chaque réseau. Au 18 décembre, **aucun compte n'est encore connecté** dans WoopSocial.
+- [ ] **Phase 1, chaque jour** : relire les brouillons, publier.
 
 ## Ce que Claude fait ensuite
 
-- [ ] **Vérifier sur le site officiel de WoopSocial** :
-  - les prix réels ;
-  - ce que contient l'offre choisie : API, nombre de comptes, posts par mois ;
-  - l'adresse de l'API.
-- [ ] **Brancher** `scripts/social.mjs` sur l'API WoopSocial : envoi des images, de la légende et de l'heure de publication.
-- [ ] **Héberger les images.** Si WoopSocial demande une URL publique, les images sont mises en ligne sur monlac.ch.
-- [ ] **Premier post de test**, montré à l'éditeur **avant** publication.
-- [ ] **Créer la tâche planifiée quotidienne** (7 h, heure suisse) :
+- [x] Brancher WoopSocial à Claude (connecteur MCP : envoi des images et création des posts).
+- [ ] **Premier brouillon de test**, une fois Instagram et TikTok connectés, montré à l'éditeur.
+- [ ] **Phase 1 : tâche planifiée quotidienne** (7 h, heure suisse) :
   1. Elle génère la story « L'eau ce matin » avec les données du jour.
   2. Elle génère le carrousel prévu ce jour-là (lundi, mercredi, vendredi).
-  3. Elle les envoie à WoopSocial avec l'heure de publication.
-  4. Elle notifie l'éditeur **seulement en cas d'échec**.
+  3. Elle les dépose dans WoopSocial **en brouillon** (jamais en publication directe).
+  4. Elle notifie l'éditeur que les brouillons sont prêts, ou en cas d'échec.
+- [ ] **Phase 2**, seulement sur accord de l'éditeur : la même tâche programme les posts au lieu de les laisser en brouillon.
 - [ ] **Bilan à 4 semaines** : visites venues des réseaux (Cloudflare Web Analytics), piliers à garder ou à réduire.
 - [ ] **Préparer les réponses types** aux commentaires courants (« c'est mesuré où ? », « et ma plage ? »).
 
@@ -97,11 +105,12 @@ Si la mise en route a lieu après le 1er janvier, le carrousel des bains du Nouv
 - **Aucune promesse de sécurité** : « le lac a toujours le dernier mot ».
 - **Pas de visage**, pas de photo d'inconnus, pas de musique sous droits.
 - **Images** : uniquement les illustrations existantes (`blog/img/ia/`). Jamais de nouvelle génération payante sans l'accord de l'éditeur (voir `CLAUDE.md`).
+- **Mention IA** : ces illustrations sont générées par IA. Chaque post coche l'option « contenu généré par IA » quand le réseau la propose (Instagram, TikTok) et la légende se termine par « Illustration générée par IA ».
 - **Pas d'achat d'abonnés**, pas de concours « tague trois amis », pas de publicité payée sans décision de l'éditeur.
 
 ## Mesure
 
-**Le chiffre qui compte** : les visites sur monlac.ch venues d'Instagram et de TikTok, dans **Cloudflare Web Analytics** (sites référents).
+**Le chiffre qui compte** : les visites sur monlac.ch venues d'Instagram et de TikTok, dans **Cloudflare Web Analytics** (sites référents). Les navigateurs intégrés des applis cachent souvent la provenance : le lien en bio porte donc une marque par réseau (`monlac.ch/?utm_source=instagram`, `?utm_source=tiktok`), à vérifier dans Cloudflare dès la première semaine.
 
 | Quand | Ce qu'on regarde | Décision |
 | --- | --- | --- |
@@ -122,9 +131,10 @@ node scripts/social.mjs carrousel <slug>   # carrousel d'article → social/out/
 - Le dossier `social/out/` n'est pas versionné.
 - La story montre 8 plages sur 6 lacs : Pâquis, Vidy, Vevey, Neuchâtel, Bienne, Zurich Mythenquai, Lucerne et Lugano. Pour changer la liste, modifier `VITRINE` dans le script.
 
-## WoopSocial : ce qu'on sait (à revérifier au branchement)
+## WoopSocial : ce qu'on sait
 
-- **Connecteur pour IA** : un serveur MCP permet à un agent IA de publier ou de programmer sur Instagram, TikTok et d'autres réseaux (https://github.com/WoopSocial/mcp).
+- **Connecteur pour IA** : branché le 18 décembre 2026. Il permet de créer des posts en brouillon, de les programmer ou de les publier, et de lire les statistiques.
+- **Brouillons** : un post peut être créé en brouillon. Sur TikTok, le mode « envoi dans la boîte de réception » laisse finir la publication dans l'appli.
 - **API et automatisations** : une API classique, et une intégration avec Make et Zapier.
 - **Prix** : un site d'avis, pas la page officielle, donne gratuit, Pro à 19 $ par mois et Business à 49 $. Il n'est pas confirmé que l'API soit incluse dans l'offre gratuite.
 
@@ -135,3 +145,4 @@ node scripts/social.mjs carrousel <slug>   # carrousel d'article → social/out/
   - générateur de visuels créé ;
   - premier lot de 12 carrousels et de la story produit (envoyé en zip) ;
   - WoopSocial choisi comme outil de publication.
+- 18 décembre 2026 : WoopSocial branché à Claude ; plan corrigé en deux phases (brouillons relus d'abord, automatique ensuite).
