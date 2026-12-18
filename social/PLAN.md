@@ -36,13 +36,14 @@ Personne d'autre ne peut faire ces étapes : elles demandent ton téléphone, to
   - lien `monlac.ch` ;
   - phrase « L'eau de 220 plages suisses, toutes les 3 h ».
 - [ ] **WoopSocial**
-  - [x] Créer un compte sur WoopSocial et le relier à Claude (connecteur MCP, pas de clé d'API à transmettre). Fait le 18 décembre 2026.
+  - [ ] Créer un compte WoopSocial **à part, au nom de contact@monlac.ch** (celui de contact@mamontagne.ch reste pour Ma Montagne).
+  - [ ] Relier ce compte à Claude : dans les connecteurs de claude.ai, déconnecter WoopSocial puis le reconnecter en se connectant avec contact@monlac.ch. Le 18 décembre 2026, le connecteur était encore relié au compte Ma Montagne.
   - [ ] Y **connecter Instagram et TikTok** : c'est toi qui dois donner l'accès sur chaque réseau. Au 18 décembre, **aucun compte n'est encore connecté** dans WoopSocial.
 - [ ] **Phase 1, chaque jour** : relire les brouillons, publier.
 
 ## Ce que Claude fait ensuite
 
-- [x] Brancher WoopSocial à Claude (connecteur MCP : envoi des images et création des posts).
+- [ ] Vérifier que le connecteur WoopSocial est bien sur contact@monlac.ch avant tout envoi (sinon, ne rien créer).
 - [ ] **Premier brouillon de test**, une fois Instagram et TikTok connectés, montré à l'éditeur.
 - [ ] **Phase 1 : tâche planifiée quotidienne** (7 h, heure suisse) :
   1. Elle génère la story « L'eau ce matin » avec les données du jour.
