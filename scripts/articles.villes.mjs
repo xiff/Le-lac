@@ -168,8 +168,8 @@ ${UL('<a href="{plage:cham}">Strandbad di Cham</a>: ingresso gratuito.', '<a hre
     ['Le port et le bain de Romanshorn au bord du lac de Constance, un grand toboggan et le lac à perte de vue', 'Romanshorn’s lake bath on Lake Constance, a long water slide and the lake stretching away', 'Das Seebad Romanshorn am Bodensee, eine lange Rutschbahn und der See bis zum Horizont', 'Il bagno di Romanshorn sul lago di Costanza, un lungo scivolo e il lago a perdita d’occhio'],
     [ROM, TZ, ARB, ARB2], {
     de: T3('Baden am Bodensee, Schweizer Ufer: Romanshorn und Arbon', 'Baden am Bodensee auf der Schweizer Seite: Seebad Romanshorn und Strandbad Arbon',
-      'Baden am Schweizer Bodenseeufer: Seebad Romanshorn mit 50-m-Becken und 100-m-Rutschbahn (CHF 10), Strandbad Arbon (CHF 8). Saison 2026, Öffnungszeiten und die Wassertemperatur von heute.',
-      'Am Schweizer Ufer des Bodensees sind <strong>Romanshorn</strong> und <strong>Arbon</strong> die grossen Seebäder. Romanshorn hat ein 50-m-Becken, eine 100-m-Rutschbahn und einen Badesteg in den See (<strong>CHF 10</strong>); das Strandbad Arbon kostet <strong>CHF 8</strong>.',
+      'Baden am Schweizer Bodenseeufer: Seebad Romanshorn mit 50-m-Becken und 100-m-Rutschbahn (CHF 10), Strandbad Arbon. Saison 2026, Öffnungszeiten und die Wassertemperatur von heute.',
+      'Am Schweizer Ufer des Bodensees sind <strong>Romanshorn</strong> und <strong>Arbon</strong> die grossen Seebäder. Romanshorn hat ein 50-m-Becken, eine 100-m-Rutschbahn und einen Badesteg in den See (<strong>CHF 10</strong>).',
       `
 <h2>Seebad Romanshorn</h2>
 ${UL('Seezugang über Treppen mit Flachwasserzone, Badesteg und Flosse im Bodensee.', '50-m-Becken mit 8 Bahnen, Sprunganlage 1, 3 und 5 m, 100-m-Wasserrutschbahn, Kinderplanschbecken, grosse Liegewiese.', 'Eintritt: CHF 10 für Erwachsene (seit der Erhöhung, vorher CHF 8), CHF 5 für Kinder (Thurgauer Zeitung).', 'Saison 2026 vom 1. Mai bis 30. August, früher als sonst wegen einer Sanierung; Frühschwimmen im Sommer dienstags und donnerstags ab 6 Uhr. Im Winter überdeckt eine Traglufthalle das 25-m-Becken.')}
@@ -178,8 +178,8 @@ ${UL('Seezugang über Treppen mit Flachwasserzone, Badesteg und Flosse im Bodens
 ${UL('Eintritt 2026: Erwachsene CHF 8, Kinder und Schüler CHF 4 (Tarif der Stadt).', 'Offen von 10 bis 19 Uhr bis 7. Juni, dann von 9 bis 20 Uhr bis 9. August (badi-info.ch).')}
 <p>Wassertemperatur heute: <a href="{plage:arbon}">Arbon</a>. Alle Badeplätze am Schweizer Ufer: <a href="{blog:plages-lac-constance}">Bodensee</a>.</p>`),
     fr: T3('Se baigner au lac de Constance, rive suisse : Romanshorn et Arbon', 'Se baigner au lac de Constance côté suisse : bains de Romanshorn et d’Arbon',
-      'Se baigner sur la rive suisse du lac de Constance : le bain de Romanshorn, bassin de 50 m et toboggan de 100 m (10 francs), le Strandbad d’Arbon (8 francs). Saison 2026, horaires et eau du jour.',
-      'Sur la rive suisse du lac de Constance, <strong>Romanshorn</strong> et <strong>Arbon</strong> sont les grands bains. Romanshorn a un bassin de 50 m, un toboggan de 100 m et un ponton dans le lac (<strong>10 francs</strong>) ; le Strandbad d’Arbon coûte <strong>8 francs</strong>.',
+      'Se baigner sur la rive suisse du lac de Constance : le bain de Romanshorn, bassin de 50 m et toboggan de 100 m (10 francs), le Strandbad d’Arbon. Saison 2026, horaires et eau du jour.',
+      'Sur la rive suisse du lac de Constance, <strong>Romanshorn</strong> et <strong>Arbon</strong> sont les grands bains. Romanshorn a un bassin de 50 m, un toboggan de 100 m et un ponton dans le lac (<strong>10 francs</strong>).',
       `
 <h2>Bain de Romanshorn</h2>
 ${UL('Accès au lac par des escaliers avec une zone peu profonde, ponton et radeaux dans le lac.', 'Bassin de 50 m à 8 lignes, plongeoirs de 1, 3 et 5 m, toboggan de 100 m, pataugeoire, grande pelouse.', 'Entrée : 10 francs pour un adulte (après la hausse, 8 francs avant), 5 francs pour un enfant (Thurgauer Zeitung).', 'Saison 2026 du 1er mai au 30 août, plus courte que d’habitude à cause de travaux ; baignade matinale l’été les mardis et jeudis dès 6 h. L’hiver, une halle gonflable couvre le bassin de 25 m.')}
@@ -188,8 +188,8 @@ ${UL('Accès au lac par des escaliers avec une zone peu profonde, ponton et rade
 ${UL('Entrée 2026 : adultes 8 francs, enfants et élèves 4 francs (tarif de la Ville).', 'Ouvert de 10 h à 19 h jusqu’au 7 juin, puis de 9 h à 20 h jusqu’au 9 août (badi-info.ch).')}
 <p>L’eau du jour : <a href="{plage:arbon}">Arbon</a>. Toutes les plages de la rive suisse : <a href="{blog:plages-lac-constance}">lac de Constance</a>.</p>`),
     en: T3('Swimming in Lake Constance, Swiss shore: Romanshorn and Arbon', 'Swimming in Lake Constance on the Swiss side: Romanshorn and Arbon lake baths',
-      'Swimming on the Swiss shore of Lake Constance: Romanshorn lake bath with a 50 m pool and 100 m slide (CHF 10), Strandbad Arbon (CHF 8). 2026 season, hours and today’s water.',
-      'On the Swiss shore of Lake Constance, <strong>Romanshorn</strong> and <strong>Arbon</strong> are the big lake baths. Romanshorn has a 50 m pool, a 100 m slide and a jetty into the lake (<strong>CHF 10</strong>); Strandbad Arbon costs <strong>CHF 8</strong>.',
+      'Swimming on the Swiss shore of Lake Constance: Romanshorn lake bath with a 50 m pool and 100 m slide (CHF 10), Strandbad Arbon. 2026 season, hours and today’s water.',
+      'On the Swiss shore of Lake Constance, <strong>Romanshorn</strong> and <strong>Arbon</strong> are the big lake baths. Romanshorn has a 50 m pool, a 100 m slide and a jetty into the lake (<strong>CHF 10</strong>).',
       `
 <h2>Seebad Romanshorn</h2>
 ${UL('Lake access by steps with a shallow area, jetty and rafts in the lake.', '50 m pool with 8 lanes, 1, 3 and 5 m boards, 100 m water slide, paddling pool, big lawn.', 'Entry: CHF 10 for adults (after the increase, CHF 8 before), CHF 5 for children (Thurgauer Zeitung).', '2026 season 1 May to 30 August, shorter than usual because of renovation; early swimming in summer on Tuesdays and Thursdays from 6 am. In winter an air dome covers the 25 m pool.')}
@@ -198,8 +198,8 @@ ${UL('Lake access by steps with a shallow area, jetty and rafts in the lake.', '
 ${UL('2026 entry: adults CHF 8, children and pupils CHF 4 (city rates).', 'Open 10 am to 7 pm until 7 June, then 9 am to 8 pm until 9 August (badi-info.ch).')}
 <p>Today’s water: <a href="{plage:arbon}">Arbon</a>. All beaches on the Swiss shore: <a href="{blog:plages-lac-constance}">Lake Constance</a>.</p>`),
     it: T3('Fare il bagno nel lago di Costanza, riva svizzera: Romanshorn e Arbon', 'Fare il bagno nel lago di Costanza sul lato svizzero: Romanshorn e Arbon',
-      'Fare il bagno sulla riva svizzera del lago di Costanza: il bagno di Romanshorn con vasca di 50 m e scivolo di 100 m (10 franchi), lo Strandbad di Arbon (8 franchi). Stagione 2026, orari e acqua di oggi.',
-      'Sulla riva svizzera del lago di Costanza, <strong>Romanshorn</strong> e <strong>Arbon</strong> sono i grandi lidi. Romanshorn ha una vasca di 50 m, uno scivolo di 100 m e un pontile nel lago (<strong>10 franchi</strong>); lo Strandbad di Arbon costa <strong>8 franchi</strong>.',
+      'Fare il bagno sulla riva svizzera del lago di Costanza: il bagno di Romanshorn con vasca di 50 m e scivolo di 100 m (10 franchi), lo Strandbad di Arbon. Stagione 2026, orari e acqua di oggi.',
+      'Sulla riva svizzera del lago di Costanza, <strong>Romanshorn</strong> e <strong>Arbon</strong> sono i grandi lidi. Romanshorn ha una vasca di 50 m, uno scivolo di 100 m e un pontile nel lago (<strong>10 franchi</strong>).',
       `
 <h2>Bagno di Romanshorn</h2>
 ${UL('Accesso al lago con scale e zona bassa, pontile e zattere nel lago.', 'Vasca di 50 m con 8 corsie, trampolini da 1, 3 e 5 m, scivolo di 100 m, piscina per bambini, grande prato.', 'Ingresso: 10 franchi per un adulto (dopo l’aumento, prima 8), 5 franchi per un bambino (Thurgauer Zeitung).', 'Stagione 2026 dal 1° maggio al 30 agosto, più corta del solito per lavori; nuoto mattutino d’estate il martedì e il giovedì dalle 6. D’inverno una tensostruttura copre la vasca da 25 m.')}

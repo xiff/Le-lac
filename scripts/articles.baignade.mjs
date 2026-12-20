@@ -553,22 +553,22 @@ const LOCAUX = {
   ],
   "fr": [
    "<strong>Furren</strong> : petit bain gratuit avec vestiaires, WC, douche froide et grill (badi-info.ch).",
-   "<strong>Strandbad Uster</strong> : saison 2026 dès le 9 mai ; entrée adulte à 6,50 francs, 3,50 francs dès 6 ans ; de 9 h à 20 h 30 en mai, jusqu’à 19 h en septembre.",
+   "<strong>Strandbad Uster</strong> : saison 2026 dès le 9 mai ; entrée adulte à 6,50 francs, 3,50 francs dès 6 ans.",
    "<strong>Strandbad Maur</strong> : entrée gratuite depuis juillet 2026. Dans une annonce du 23 juin 2026, la commune dit que l’exploitant ne peut plus assurer ni l’exploitation ni la surveillance des bains : la situation a pu changer depuis, à vérifier auprès de la commune."
   ],
   "en": [
    "<strong>Furren</strong>: a small free bath with changing rooms, toilets, a cold shower and a grill (badi-info.ch).",
-   "<strong>Strandbad Uster</strong>: 2026 season from 9 May; adult entry CHF 6.50, CHF 3.50 from age 6; 9am to 8.30pm in May, until 7pm in September.",
+   "<strong>Strandbad Uster</strong>: 2026 season from 9 May; adult entry CHF 6.50, CHF 3.50 from age 6.",
    "<strong>Strandbad Maur</strong>: free entry since July 2026. In a notice of 23 June 2026 the municipality says the operator can no longer ensure either operation or lifeguard supervision: the situation may have changed since, check with the municipality."
   ],
   "de": [
    "<strong>Furren</strong>: kleines Gratis-Seebad mit Garderobe, WC, Kaltwasserdusche und Grill (badi-info.ch).",
-   "<strong>Strandbad Uster</strong>: Saison 2026 ab 9. Mai; Eintritt Erwachsene CHF 6.50, Kinder ab 6 Jahren CHF 3.50; im Mai von 9 bis 20.30 Uhr, im September bis 19 Uhr.",
+   "<strong>Strandbad Uster</strong>: Saison 2026 ab 9. Mai; Eintritt Erwachsene CHF 6.50, Kinder ab 6 Jahren CHF 3.50.",
    "<strong>Strandbad Maur</strong>: freier Eintritt seit Juli 2026. In einer Mitteilung vom 23. Juni 2026 schreibt die Gemeinde, dass der Pächter weder den Badebetrieb noch die Badeaufsicht gewährleisten kann: Die Lage kann sich seither geändert haben, bei der Gemeinde nachfragen."
   ],
   "it": [
    "<strong>Furren</strong>: piccolo bagno gratuito con spogliatoi, servizi, doccia fredda e griglia (badi-info.ch).",
-   "<strong>Strandbad Uster</strong>: stagione 2026 dal 9 maggio; ingresso adulti 6,50 franchi, 3,50 franchi dai 6 anni; dalle 9 alle 20.30 a maggio, fino alle 19 a settembre.",
+   "<strong>Strandbad Uster</strong>: stagione 2026 dal 9 maggio; ingresso adulti 6,50 franchi, 3,50 franchi dai 6 anni.",
    "<strong>Strandbad Maur</strong>: ingresso gratuito da luglio 2026. In un avviso del 23 giugno 2026 il comune dice che il gestore non può più garantire né l’esercizio né la sorveglianza dei bagni: la situazione può essere cambiata da allora, da verificare con il comune."
   ]
  },
