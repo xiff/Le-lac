@@ -2,6 +2,7 @@
 
 - [ ] **Affiliation** : contacter tous les endroits proposés dans l’app (bars et restos de `lieux.js`,
   loueurs, écoles et saunas de `locations.js`) pour leur proposer un programme d’affiliation.
+- [ ] **Connecteur WoopSocial Mon Lac** : créer le compte WoopSocial au nom de contact@monlac.ch, puis ajouter dans claude.ai (Connecteurs) un **deuxième connecteur** personnalisé « WoopSocial Mon Lac », même adresse de serveur que l’actuel, connecté avec contact@monlac.ch. L’actuel reste sur contact@mamontagne.ch (Ma Montagne). Si claude.ai refuse un doublon : plan B, une clé d’API du compte Mon Lac enregistrée sur l’environnement cloud du dépôt. Ensuite, nouvelle session, et Claude vérifie le compte avant tout envoi.
 - [ ] **Réseaux sociaux : voir `social/PLAN.md`** (Instagram + TikTok via WoopSocial, décidé le 15 décembre 2026). Ancienne note :
   **Routine réseaux sociaux** (à préparer, puis à automatiser si on le souhaite) : une tâche planifiée qui prépare les publications du jour, sur le modèle de la routine hebdomadaire des articles.
   - [ ] **Choisir les réseaux et le ton** : quels comptes (Instagram, Facebook, LinkedIn, X, Threads, Mastodon, Bluesky…), dans quelles langues, à quelle fréquence ; même voix que le site (« nous », sans alarmisme, sans fausse fraîcheur ni chiffre inventé).
