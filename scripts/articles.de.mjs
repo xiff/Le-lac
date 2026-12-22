@@ -111,10 +111,19 @@ ${h.listeLoc(['sauna'], L)}
 ${h.listePlages((s) => s.region === 'Genève', L)}
 <h2>Wo kann man im Zentrum von Genf baden?</h2>
 <p>Mitten in der Rade liegen die <a href="{plage:bains-des-paquis}">Bains des Pâquis</a> am rechten Ufer und der <a href="{plage:plage-des-eaux-vives}">Strand Eaux-Vives</a> am linken Ufer, beide nur wenige Schritte vom Zentrum. Etwas weiter am linken Ufer ergänzen <a href="{plage:geneve-plage}">Genève-Plage</a> und <a href="{plage:baby-plage}">Baby-Plage</a> das Angebot.</p>
+<h2>Was kostet der Eintritt, und wann ist offen?</h2>
+<p>Laut Kanton sind die meisten öffentlichen Badeplätze gratis und das ganze Jahr zugänglich; zwei Orte verlangen Eintritt. Preise geprüft am 22. Dezember 2026:</p>
+<ul class="liste">
+  <li><strong>Bains des Pâquis</strong>: im Sommer 2 Franken ab 16 Jahren, 1 Franken für Kinder sowie mit AHV oder IV, gratis unter 6 Jahren. Von Mitte September bis Ende Mai sind die Garderoben für Winterbadende von 9 bis 20.30 Uhr offen, für 2 Franken.</li>
+  <li><strong>Genève-Plage</strong>: 2026 vom 14. Mai bis 27. September geöffnet. Eintritt 7 Franken ab 16 Jahren, 3.50 Franken von 6 bis 15 Jahren; Erwachsene zahlen werktags ab 17 Uhr 4.50 Franken, ausser an Feiertagen. Die Daten für 2027 stehen noch nicht auf der Website.</li>
+  <li><strong>Strand Eaux-Vives</strong>: gratis, mit 400 Metern Strand und einem zwei Hektaren grossen Park.</li>
+</ul>
+<h2>Welche Badeplätze sind beaufsichtigt?</h2>
+<p>Laut Kanton nur drei: die Bains des Pâquis, Genève-Plage und der Strand von Hermance, und nur während der Öffnungszeiten. An allen anderen Orten gibt es keine Badeaufsicht.</p>
 <h2>Wo kann man in Genf am Wasser etwas trinken?</h2>
 ${h.listeLieux((x) => x.zone === 'geneve', L)}
 <h2>Kann man überall baden?</h2>
-<p>Vor dem Baden sollte man die Wasserqualität beim Kanton prüfen, der datierte Analysen Badeplatz für Badeplatz veröffentlicht: siehe <a href="{blog:qualite-eau-baignade-leman}">wie man die Wasserqualität prüft</a>. Im Winter praktizieren die Mutigsten das <a href="{blog:bain-d-hiver-leman}">Winterbaden</a>.</p>
+<p>Vor dem Baden sollte man die Wasserqualität beim Kanton prüfen, der datierte Analysen Badeplatz für Badeplatz veröffentlicht: siehe <a href="{blog:qualite-eau-baignade-leman}">wie man die Wasserqualität prüft</a>. Kontrolliert wird alle drei bis vier Wochen von Mitte April bis Ende September: Ausserhalb dieser Zeit gibt es keine aktuelle Analyse. In Flüssen rät der Kanton zu jeder Jahreszeit dringend vom Baden ab, ausser in der <a href="{blog:baignade-rhone-geneve}">Rhone</a> oberhalb der Mündung der Arve. Im Winter praktizieren die Mutigsten das <a href="{blog:bain-d-hiver-leman}">Winterbaden</a>.</p>
 `,
   },
   'paddle-leman': {

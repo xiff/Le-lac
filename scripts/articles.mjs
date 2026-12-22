@@ -433,7 +433,7 @@ ${listeLoc(['sauna'], L)}
   },
   {
     slug: 'plages-geneve', publie: '2026-10-27', modifie: '2026-11-08', ...IMG.paquisEte,
-    sources: [GE_QUALITE, ALPLAKES],
+    sources: [GE_QUALITE, ['Canton de Genève, « Accès à l’eau et consignes de baignade »', 'https://www.ge.ch/plages-lieux-baignade-eaux-vives-geneve/acces-eau-consignes-baignade'], ['Bains des Pâquis, « Plage »', 'https://aubp.ch/bains-et-sports/plage/'], ['Bains des Pâquis, « Baigneurs d’hiver »', 'https://aubp.ch/bains-et-sports/baigneurs-dhiver/'], ['Genève-Plage, « Horaires & tarifs »', 'https://geneve-plage.ch/horaires-tarifs/'], ALPLAKES],
     fr: {
       titre: 'Où se baigner à Genève : les plages du canton, une par une',
       h1: 'Où se baigner à Genève : toutes les plages du canton',
@@ -445,10 +445,19 @@ ${listeLoc(['sauna'], L)}
 ${listePlages((s) => s.region === 'Genève', L)}
 <h2>Où se baigner au centre de Genève ?</h2>
 <p>Au cœur de la rade, les <a href="{plage:bains-des-paquis}">Bains des Pâquis</a> sur la rive droite et la <a href="{plage:plage-des-eaux-vives}">plage des Eaux-Vives</a> sur la rive gauche sont à deux pas du centre. Un peu plus loin sur la rive gauche, <a href="{plage:geneve-plage}">Genève-Plage</a> et <a href="{plage:baby-plage}">Baby-Plage</a> complètent l’offre.</p>
+<h2>Combien coûte l’entrée, et quand est-ce ouvert ?</h2>
+<p>Selon le canton, la plupart des plages publiques sont gratuites et accessibles en toute saison ; deux lieux font payer l’entrée. Tarifs relevés le 22 décembre 2026 :</p>
+<ul class="liste">
+  <li><strong>Bains des Pâquis</strong> : l’été, 2 francs dès 16 ans, 1 franc pour les enfants, l’AVS et l’AI, gratuit avant 6 ans. De mi-septembre à fin mai, les vestiaires des baigneurs d’hiver sont ouverts de 9h à 20h30, pour 2 francs.</li>
+  <li><strong>Genève-Plage</strong> : ouverte du 14 mai au 27 septembre en 2026. Entrée à 7 francs dès 16 ans, 3.50 francs de 6 à 15 ans ; 4.50 francs pour les adultes dès 17h en semaine, hors jours fériés. Les dates de 2027 ne sont pas encore affichées sur son site.</li>
+  <li><strong>Plage des Eaux-Vives</strong> : gratuite, 400 mètres de plage et un parc de deux hectares.</li>
+</ul>
+<h2>Quelles plages sont surveillées ?</h2>
+<p>Trois seulement, d’après le canton : les Bains des Pâquis, Genève-Plage et la plage d’Hermance, et uniquement pendant leurs horaires d’ouverture. Partout ailleurs, il n’y a pas de maître-nageur.</p>
 <h2>Où boire un verre au bord de l’eau à Genève ?</h2>
 ${listeLieux((x) => x.zone === 'geneve', L)}
 <h2>Peut-on se baigner partout ?</h2>
-<p>Avant de se baigner, il faut vérifier la qualité de l’eau auprès du canton, qui publie des analyses datées plage par plage : voir <a href="{blog:qualite-eau-baignade-leman}">comment vérifier la qualité de l’eau</a>. L’hiver, les plus courageux pratiquent le <a href="{blog:bain-d-hiver-leman}">bain d’hiver</a>.</p>`,
+<p>Avant de se baigner, il faut vérifier la qualité de l’eau auprès du canton, qui publie des analyses datées plage par plage : voir <a href="{blog:qualite-eau-baignade-leman}">comment vérifier la qualité de l’eau</a>. Les contrôles ont lieu toutes les trois à quatre semaines, de mi-avril à fin septembre : hors de cette période, il n’y a pas d’analyse récente. En rivière, le canton déconseille fortement la baignade en toute saison, sauf dans le <a href="{blog:baignade-rhone-geneve}">Rhône</a> en amont de sa jonction avec l’Arve. L’hiver, les plus courageux pratiquent le <a href="{blog:bain-d-hiver-leman}">bain d’hiver</a>.</p>`,
     },
     en: {
       titre: 'Where to swim in Geneva: every beach in the canton',
@@ -461,10 +470,19 @@ ${listeLieux((x) => x.zone === 'geneve', L)}
 ${listePlages((s) => s.region === 'Genève', L)}
 <h2>Where can you swim in central Geneva?</h2>
 <p>Right in the harbour, the <a href="{plage:bains-des-paquis}">Bains des Pâquis</a> on the right bank and <a href="{plage:plage-des-eaux-vives}">Eaux-Vives beach</a> on the left bank are a short walk from the centre. A little further along the left bank, <a href="{plage:geneve-plage}">Genève-Plage</a> and <a href="{plage:baby-plage}">Baby-Plage</a> complete the picture.</p>
+<h2>How much does it cost, and when is it open?</h2>
+<p>According to the canton, most public beaches are free and accessible all year round; two places charge for entry. Prices checked on 22 December 2026:</p>
+<ul class="liste">
+  <li><strong>Bains des Pâquis</strong>: in summer, 2 francs from age 16, 1 franc for children and for AVS/AI pensioners, free under 6. From mid-September to the end of May, the winter swimmers’ changing rooms are open from 9 am to 8.30 pm, for 2 francs.</li>
+  <li><strong>Genève-Plage</strong>: open from 14 May to 27 September in 2026. Entry is 7 francs from age 16 and 3.50 francs from 6 to 15; adults pay 4.50 francs after 5 pm on weekdays, except public holidays. The 2027 dates are not on its website yet.</li>
+  <li><strong>Eaux-Vives beach</strong>: free, with 400 metres of beach and a two-hectare park.</li>
+</ul>
+<h2>Which beaches have lifeguards?</h2>
+<p>Only three, according to the canton: the Bains des Pâquis, Genève-Plage and Hermance beach, and only during their opening hours. Everywhere else, there is no lifeguard.</p>
 <h2>Where can you have a drink by the water in Geneva?</h2>
 ${listeLieux((x) => x.zone === 'geneve', L)}
 <h2>Can you swim anywhere?</h2>
-<p>Before swimming, check the water quality with the canton, which publishes dated tests beach by beach: see <a href="{blog:qualite-eau-baignade-leman}">how to check water quality</a>. In winter, the bravest go <a href="{blog:bain-d-hiver-leman}">winter swimming</a>.</p>`,
+<p>Before swimming, check the water quality with the canton, which publishes dated tests beach by beach: see <a href="{blog:qualite-eau-baignade-leman}">how to check water quality</a>. Tests are run every three to four weeks from mid-April to the end of September: outside that period there is no recent result. In rivers, the canton strongly advises against swimming in any season, except in the <a href="{blog:baignade-rhone-geneve}">Rhône</a> upstream of its confluence with the Arve. In winter, the bravest go <a href="{blog:bain-d-hiver-leman}">winter swimming</a>.</p>`,
     },
   },
   {
@@ -873,7 +891,7 @@ const DATES = {
   'plages-lac-joux': ['2026-10-31', '2026-11-13'], 'bain-d-hiver-leman': ['2026-10-31', '2026-11-17'],
   'paddle-leman': ['2026-11-01', '2026-12-01'], 'plages-lac-constance': ['2026-11-01', '2026-11-13'],
   'temperature-lac-bienne': ['2026-11-01', '2026-11-24'], 'plages-lac-morat': ['2026-11-02', '2026-11-13'],
-  'plages-geneve': ['2026-11-02', '2026-11-05'], 'plages-lac-majeur': ['2026-11-02', '2026-11-13'],
+  'plages-geneve': ['2026-11-02', '2026-12-22'], 'plages-lac-majeur': ['2026-11-02', '2026-11-13'],
   'bain-d-hiver-zurich': ['2026-11-02', '2026-12-01'], 'plages-lac-lucerne': ['2026-11-03', '2026-11-13'],
   'temperature-lac-thoune': ['2026-11-03'], 'kitesurf-windsurf-wingfoil-leman': ['2026-11-03', '2026-11-17'],
   'plages-lac-gruyere': ['2026-11-04', '2026-11-13'], 'temperature-lac-gruyere': ['2026-11-04'],
@@ -893,7 +911,7 @@ const DATES = {
   'temperature-lac-brienz': ['2026-11-12'], 'plages-lac-baldegg': ['2026-11-12', '2026-11-13'],
   'coupe-de-noel-geneve': ['2026-11-15'],
   'ou-se-baigner-en-suisse': ['2026-11-29'], 'badis-zurich': ['2026-12-04'], 'baden-in-luzern': ['2026-12-11'], 'lidi-di-lugano': ['2026-12-18'], 'badis-am-zugersee': ['2026-12-29'], 'baden-am-bodensee': ['2027-01-05'], 'lidi-lago-maggiore': ['2027-01-12'], 'seeueberquerung-zurich': ['2026-12-02'], 'limmatschwimmen-zurich': ['2026-12-09'], 'seeueberquerung-luzern': ['2026-12-16'], 'traversata-lago-di-lugano': ['2026-12-22'], 'bienfaits-bain-froid': ['2026-11-15'], 'respiration-eau-froide': ['2026-11-15'], 'programme-4-semaines-bain-d-hiver': ['2026-11-15'],
-  'neoprene-bain-d-hiver': ['2026-11-15'], 'bain-d-hiver-en-groupe-suisse': ['2026-11-15'],
+  'neoprene-bain-d-hiver': ['2026-11-15'], 'bain-d-hiver-en-groupe-suisse': ['2026-11-15', '2026-12-22'],
   // « Comprendre le lac » : deux par jour, thèmes mélangés ; un article daté d'un jour futur n'est publié qu'à cette date (voir plus bas).
   'vents-du-leman': ['2026-11-16'], 'lacs-les-plus-chauds-et-les-plus-froids': ['2026-11-16'],
   'seiches-leman': ['2026-11-17'], 'microclimat-du-leman': ['2026-11-17'],

@@ -111,10 +111,19 @@ ${h.listeLoc(['sauna'], L)}
 ${h.listePlages((s) => s.region === 'Genève', L)}
 <h2>Dove fare il bagno nel centro di Ginevra?</h2>
 <p>Nel cuore della rada, i <a href="{plage:bains-des-paquis}">Bains des Pâquis</a> sulla riva destra e la <a href="{plage:plage-des-eaux-vives}">spiaggia delle Eaux-Vives</a> sulla riva sinistra sono a due passi dal centro. Un po’ più lontano sulla riva sinistra, <a href="{plage:geneve-plage}">Genève-Plage</a> e <a href="{plage:baby-plage}">Baby-Plage</a> completano l’offerta.</p>
+<h2>Quanto costa l’ingresso, e quando è aperto?</h2>
+<p>Secondo il cantone, la maggior parte delle spiagge pubbliche è gratuita e accessibile tutto l’anno; due luoghi fanno pagare l’ingresso. Prezzi verificati il 22 dicembre 2026:</p>
+<ul class="liste">
+  <li><strong>Bains des Pâquis</strong>: d’estate 2 franchi dai 16 anni, 1 franco per bambini e beneficiari AVS o AI, gratis sotto i 6 anni. Da metà settembre a fine maggio gli spogliatoi per i bagnanti invernali sono aperti dalle 9 alle 20.30, per 2 franchi.</li>
+  <li><strong>Genève-Plage</strong>: aperta dal 14 maggio al 27 settembre nel 2026. Ingresso a 7 franchi dai 16 anni, 3.50 franchi da 6 a 15 anni; gli adulti pagano 4.50 franchi dalle 17 nei giorni feriali, festivi esclusi. Le date del 2027 non sono ancora sul suo sito.</li>
+  <li><strong>Spiaggia delle Eaux-Vives</strong>: gratuita, con 400 metri di spiaggia e un parco di due ettari.</li>
+</ul>
+<h2>Quali spiagge sono sorvegliate?</h2>
+<p>Solo tre, secondo il cantone: i Bains des Pâquis, Genève-Plage e la spiaggia di Hermance, e soltanto durante gli orari di apertura. Altrove non c’è un bagnino.</p>
 <h2>Dove bere qualcosa in riva all’acqua a Ginevra?</h2>
 ${h.listeLieux((x) => x.zone === 'geneve', L)}
 <h2>Si può fare il bagno ovunque?</h2>
-<p>Prima di fare il bagno bisogna verificare la qualità dell’acqua presso il cantone, che pubblica analisi datate spiaggia per spiaggia: vedi <a href="{blog:qualite-eau-baignade-leman}">come verificare la qualità dell’acqua</a>. D’inverno, i più coraggiosi praticano il <a href="{blog:bain-d-hiver-leman}">bagno invernale</a>.</p>
+<p>Prima di fare il bagno bisogna verificare la qualità dell’acqua presso il cantone, che pubblica analisi datate spiaggia per spiaggia: vedi <a href="{blog:qualite-eau-baignade-leman}">come verificare la qualità dell’acqua</a>. I controlli si fanno ogni tre o quattro settimane, da metà aprile a fine settembre: fuori da questo periodo non ci sono analisi recenti. Nei fiumi il cantone sconsiglia vivamente il bagno in ogni stagione, tranne nel <a href="{blog:baignade-rhone-geneve}">Rodano</a> a monte della confluenza con l’Arve. D’inverno, i più coraggiosi praticano il <a href="{blog:bain-d-hiver-leman}">bagno invernale</a>.</p>
 `,
   },
   'paddle-leman': {
