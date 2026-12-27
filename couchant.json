@@ -165,7 +165,7 @@
  },
  "vevey": {
   "ete": false,
-  "equinoxe": false
+  "equinoxe": true
  },
  "la-tour-de-peilz": {
   "ete": true,

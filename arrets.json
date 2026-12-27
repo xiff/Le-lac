@@ -44,8 +44,8 @@
   "m": 234
  },
  "bellevue": {
-  "nom": "Creux-de-Genthod, gare",
-  "m": 475
+  "nom": "Genthod-Bellevue, gare",
+  "m": 106
  },
  "genthod": {
   "nom": "Creux-de-Genthod, gare",
@@ -57,7 +57,7 @@
  },
  "celigny": {
   "nom": "Céligny (lac)",
-  "m": 639
+  "m": 86
  },
  "mies": {
   "nom": "Tannay",
@@ -164,8 +164,8 @@
   "m": 110
  },
  "vevey": {
-  "nom": "Vevey",
-  "m": 84
+  "nom": "Vevey, Arabie",
+  "m": 279
  },
  "la-tour-de-peilz": {
   "nom": "La Tour-de-Peilz, centre",
@@ -741,8 +741,8 @@
   "m": 252
  },
  "sarnen": {
-  "nom": "Sachseln, Brünigstrasse",
-  "m": 615
+  "nom": "Sarnen, Seefeld Park/Spital",
+  "m": 597
  },
  "silvaplana": {
   "nom": "Silvaplana, Camping",
