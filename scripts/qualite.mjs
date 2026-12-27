@@ -13,26 +13,28 @@ const CLASSES = { 'Eau de qualité excellente à bonne': 1, 'Eau de qualité bon
 const texte = (t) => String(t ?? '').replace(/&#8211;/g, '–').replace(/&#8217;/g, '’').replace(/&amp;/g, '&').replace(/<[^>]+>/g, '').trim();
 const km = (a, b) => Math.hypot((a.lat - b.lat) * 111.2, (a.lon - b.lon) * 111.2 * Math.cos((46.4 * Math.PI) / 180));
 
-// Pour chaque plage de l'app, la plage CIPEL la plus proche à moins de 1,5 km.
+// Au-delà, le point analysé est une autre plage : Corsier-Port affichait l'analyse de la Savonnière, à 785 m, dans la commune voisine.
+const RAYON_KM = 0.75;
+// Pour chaque plage de l'app, la plage CIPEL la plus proche.
 export function associer(features, spots = SPOTS) {
   const cipel = features.map((f) => ({ nom: texte(f.properties?.name), lat: +f.geometry?.coordinates?.[1], lon: +f.geometry?.coordinates?.[0], qualite: CLASSES[f.properties?.quality] ?? null, alerte: texte(f.properties?.alert) }))
     .filter((p) => p.nom && Number.isFinite(p.lat) && Number.isFinite(p.lon) && p.qualite != null);
   const res = {};
   for (const s of spots) {
     const p = cipel.reduce((m, x) => (!m || km(s, x) < km(s, m) ? x : m), null);
-    if (p && km(s, p) <= 1.5) res[s.id] = { plage: p.nom, qualite: p.qualite, ...(p.alerte ? { alerte: p.alerte } : {}) };
+    if (p && km(s, p) <= RAYON_KM) res[s.id] = { plage: p.nom, qualite: p.qualite, ...(p.alerte ? { alerte: p.alerte } : {}) };
   }
   return res;
 }
 
-// Analyses genevoises (à moins de 1 km) prioritaires sur la CIPEL : plus récentes et mesurées sur place.
+// Analyses genevoises prioritaires sur la CIPEL : plus récentes et mesurées sur place.
 export function fusionner(cipel, featuresGe, spots = SPOTS) {
   const ge = featuresGe.map((f) => ({ nom: texte(f.properties?.NOM_PLAGE), lat: +f.geometry?.coordinates?.[1], lon: +f.geometry?.coordinates?.[0], qualite: classeGe(f.properties?.QUALITE ?? ''), date: f.properties?.MISE_A_JOUR }))
     .filter((p) => p.nom && Number.isFinite(p.lat) && p.qualite != null);
   const res = { ...cipel };
   for (const s of spots) {
     const p = ge.reduce((m, x) => (!m || km(s, x) < km(s, m) ? x : m), null);
-    if (p && km(s, p) <= 1) res[s.id] = { plage: p.nom, qualite: p.qualite, source: 'ge', ...(p.date ? { date: p.date } : {}) };
+    if (p && km(s, p) <= RAYON_KM) res[s.id] = { plage: p.nom, qualite: p.qualite, source: 'ge', ...(p.date ? { date: p.date } : {}) };
   }
   return res;
 }

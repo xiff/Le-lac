@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { associer } from './scripts/qualite.mjs';
 
 const f = (nom, lon, lat, quality, alert = '') => ({ geometry: { coordinates: [lon, lat] }, properties: { name: nom, quality, alert } });
-test('association à la plage CIPEL la plus proche, à moins de 1,5 km', () => {
+test('association à la plage CIPEL la plus proche', () => {
   const spots = [{ id: 'a', lat: 46.2105, lon: 6.1556 }, { id: 'b', lat: 46.40, lon: 6.59 }];
   const r = associer([
     f('Bains des P&acirc;quis &#8211; Genève', 6.1560, 46.2110, 'Eau de qualité excellente à bonne'),
@@ -17,7 +17,7 @@ test('association à la plage CIPEL la plus proche, à moins de 1,5 km', () => {
 });
 
 import { fusionner, classeGe } from './scripts/qualite.mjs';
-test('analyses genevoises prioritaires sur la CIPEL, à moins de 1 km', () => {
+test('analyses genevoises prioritaires sur la CIPEL', () => {
   assert.equal(classeGe('Bonne'), 1); assert.equal(classeGe('Moyenne'), 2);
   assert.equal(classeGe('Peut être momentanément polluée'), 3); assert.equal(classeGe('Baignade interdite'), 4);
   const spots = [{ id: 'a', lat: 46.2105, lon: 6.1556 }, { id: 'b', lat: 46.40, lon: 6.59 }];
@@ -26,4 +26,10 @@ test('analyses genevoises prioritaires sur la CIPEL, à moins de 1 km', () => {
   const r = fusionner(cipel, ge, spots);
   assert.deepEqual(r.a, { plage: 'Pâquis', qualite: 2, source: 'ge', date: '01-09-2026' });
   assert.deepEqual(r.b, cipel.b);
+});
+
+test('la Savonnière (785 m, commune voisine) ne vaut pas pour Corsier-Port', () => {
+  const spots = [{ id: 'corsier-port', lat: 46.2668, lon: 6.2106 }];
+  assert.deepEqual(associer([f('La Savonnière', 6.200996, 46.264789, 'Eau de qualité excellente à bonne')], spots), {});
+  assert.deepEqual(fusionner({}, [{ geometry: { coordinates: [6.200897, 46.264509] }, properties: { NOM_PLAGE: 'Plage de la Savonnière', QUALITE: 'Bonne', MISE_A_JOUR: '31-08-2026' } }], spots), {});
 });
