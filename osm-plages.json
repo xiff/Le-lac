@@ -395,7 +395,7 @@
   "sable": false,
   "chiens": null,
   "chiensNom": null,
-  "jeux": false,
+  "jeux": true,
   "plongeoir": null
  },
  "anthy-sur-leman": {

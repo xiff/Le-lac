@@ -33,7 +33,7 @@
  },
  "corsier-port": {
   "ete": true,
-  "equinoxe": false
+  "equinoxe": true
  },
  "anieres": {
   "ete": true,
@@ -224,8 +224,8 @@
   "equinoxe": true
  },
  "thonon-saint-disdille": {
-  "ete": false,
-  "equinoxe": false
+  "ete": true,
+  "equinoxe": true
  },
  "anthy-sur-leman": {
   "ete": true,
