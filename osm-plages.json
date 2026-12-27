@@ -78,8 +78,8 @@
  },
  "bellevue": {
   "sable": false,
-  "chiens": "designated",
-  "chiensNom": "Plage pour chiens",
+  "chiens": null,
+  "chiensNom": null,
   "jeux": false,
   "plongeoir": null
  },
@@ -290,7 +290,7 @@
   "sable": false,
   "chiens": null,
   "chiensNom": null,
-  "jeux": false,
+  "jeux": true,
   "plongeoir": null
  },
  "la-tour-de-peilz": {
@@ -364,10 +364,10 @@
   "plongeoir": null
  },
  "neuvecelle": {
-  "sable": false,
+  "sable": true,
   "chiens": null,
   "chiensNom": null,
-  "jeux": true,
+  "jeux": false,
   "plongeoir": null
  },
  "evian": {
@@ -1414,7 +1414,7 @@
   "plongeoir": null
  },
  "sarnen": {
-  "sable": true,
+  "sable": false,
   "chiens": null,
   "chiensNom": null,
   "jeux": true,
