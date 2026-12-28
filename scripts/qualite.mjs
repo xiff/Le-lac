@@ -2,8 +2,8 @@
 // - plages genevoises : analyses du canton (SITG ECO_PLAGES, toutes les 3-4 semaines d'avril à octobre, licence ouverte opendata.swiss) ;
 // - ailleurs : carte de la CIPEL (classement annuel, ~120 plages).
 // Son serveur n'autorise pas les appels depuis le navigateur : récupérée par GitHub Actions, publiée dans qualite.json.
-import { writeFile } from 'node:fs/promises';
-import { SPOTS } from '../spots.js';
+import { readFile, writeFile } from 'node:fs/promises';
+import { SPOTS, lacDe } from '../spots.js';
 
 const URL = 'https://www.cipel.org/wp-content/themes/cipel/beaches/beaches-data.php';
 const URL_GE = 'https://vector.sitg.ge.ch/arcgis/rest/services/ECO_PLAGES/FeatureServer/0/query?where=1%3D1&outFields=NOM_PLAGE,NOM_COMMUNE,QUALITE,MISE_A_JOUR&outSR=4326&f=geojson';
@@ -49,8 +49,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   try { // Genève en plus ; en cas d'échec on garde la CIPEL seule
     const ge = await (await fetch(URL_GE, { headers: { 'User-Agent': 'LeLacAujourdhui/1.0 (+https://github.com/xiff/le-lac)' } })).json();
     spots = fusionner(spots, ge.features ?? []);
-  } catch (e) { console.error('SITG Genève indisponible :', e.message); }
-  if (Object.keys(spots).length < SPOTS.length / 2) { console.error('CIPEL : trop peu de plages associées, qualite.json inchangé.'); process.exit(0); }
+  } catch (e) { // panne du canton : on garde ses dernières analyses, l'app masque celles de plus de 30 jours
+    console.error('SITG Genève indisponible :', e.message);
+    for (const [id, q] of Object.entries(JSON.parse(await readFile('qualite.json', 'utf8')).spots)) if (q.source === 'ge') spots[id] = q;
+  }
+  // Seul le Léman est couvert : compter les plages des autres lacs bloquait toute mise à jour depuis leur ajout.
+  if (Object.keys(spots).length < SPOTS.filter((x) => lacDe(x) === 'leman').length / 2) { console.error('CIPEL : trop peu de plages associées, qualite.json inchangé.'); process.exit(0); }
   await writeFile('qualite.json', JSON.stringify({ source: 'Qualité des eaux de baignade : Canton de Genève (SITG) et CIPEL', spots }) + '\n');
   console.log(`qualite.json : ${Object.keys(spots).length}/${SPOTS.length} plages.`);
 }
