@@ -153,23 +153,39 @@ const LOCAUX = {
    [
     "Kidora, plage des Jeunes-Rives",
     "https://kidora.ch/activites/plage-des-jeunes-rives-neuchatel"
+   ],
+   [
+    "La Télé, café-bain, restaurant et travaux aux Jeunes-Rives",
+    "https://latele.ch/articles/jeunes-rives-ne-ouverture-cet-ete-du-cafe-bain-et-du-restaurant"
+   ],
+   [
+    "RTS, fermeture du parking des Jeunes-Rives",
+    "https://www.rts.ch/info/regions/neuchatel/2026/article/neuchatel-fermeture-du-parking-des-jeunes-rives-pour-un-parc-de-loisirs-29126602.html"
+   ],
+   [
+    "Caritas Neuchâtel, Le Café-Bain des Jeunes-Rives",
+    "https://caritas-regio.ch/fr/a-propos-de-caritas/neuchatel/lautre-bain-public"
    ]
   ],
   "fr": [
    "Les plages du lac sont pour la plupart gratuites ; seuls les bains avec piscine (Serrières, Nid-du-Crô) sont payants, d’après l’annuaire Torpille.",
-   "<strong>Jeunes-Rives</strong> : plage urbaine gratuite, avec douches, toilettes et pelouses, à environ 5 minutes à pied de la gare, d’après Kidora."
+   "<strong>Jeunes-Rives</strong> : plage urbaine gratuite, avec douches, toilettes et pelouses, à environ 5 minutes à pied de la gare, d’après Kidora.",
+   "<strong>Ce qui a changé aux Jeunes-Rives</strong> (relevé le 29 décembre 2026) : le parking a fermé définitivement début 2026 ; la RTS cite comme solution le parking-relais du Nid-du-Crô. L’arrière du site (secteur 2) est en travaux jusqu’à l’été 2027. Au bord de l’eau, le <strong>Café-Bain</strong> de Caritas est ouvert du mercredi au dimanche de 9 h à 22 h, avec un accès au lac et, en saison froide, deux saunas."
   ],
   "en": [
    "Most of the lake’s beaches are free; only the baths with a pool (Serrières, Nid-du-Crô) charge, according to the Torpille directory.",
-   "<strong>Jeunes-Rives</strong>: a free city beach with showers, toilets and lawns, about 5 minutes’ walk from the station, according to Kidora."
+   "<strong>Jeunes-Rives</strong>: a free city beach with showers, toilets and lawns, about 5 minutes’ walk from the station, according to Kidora.",
+   "<strong>What has changed at Jeunes-Rives</strong> (checked on 29 December 2026): the car park closed for good in early 2026; the broadcaster RTS mentions the Nid-du-Crô park-and-ride as an alternative. The rear of the site (sector 2) is under construction until summer 2027. By the water, Caritas’s <strong>Café-Bain</strong> is open Wednesday to Sunday, 9am to 10pm, with lake access and, in the cold season, two saunas."
   ],
   "de": [
    "Die meisten Strände am See sind gratis; nur die Bäder mit Schwimmbecken (Serrières, Nid-du-Crô) kosten Eintritt, laut dem Verzeichnis Torpille.",
-   "<strong>Jeunes-Rives</strong>: gratis Stadtstrand mit Duschen, WC und Wiesen, etwa 5 Gehminuten vom Bahnhof, laut Kidora."
+   "<strong>Jeunes-Rives</strong>: gratis Stadtstrand mit Duschen, WC und Wiesen, etwa 5 Gehminuten vom Bahnhof, laut Kidora.",
+   "<strong>Was sich bei den Jeunes-Rives geändert hat</strong> (Stand 29. Dezember 2026): Der Parkplatz ist seit Anfang 2026 endgültig geschlossen; RTS nennt als Alternative das Park-and-Ride Nid-du-Crô. Im hinteren Teil (Sektor 2) wird bis Sommer 2027 gebaut. Direkt am Wasser ist das <strong>Café-Bain</strong> der Caritas von Mittwoch bis Sonntag von 9 bis 22 Uhr offen, mit Seezugang und in der kalten Jahreszeit zwei Saunas."
   ],
   "it": [
    "La maggior parte delle spiagge del lago è gratuita; solo i bagni con piscina (Serrières, Nid-du-Crô) sono a pagamento, secondo l’elenco Torpille.",
-   "<strong>Jeunes-Rives</strong>: spiaggia urbana gratuita con docce, servizi e prati, a circa 5 minuti a piedi dalla stazione, secondo Kidora."
+   "<strong>Jeunes-Rives</strong>: spiaggia urbana gratuita con docce, servizi e prati, a circa 5 minuti a piedi dalla stazione, secondo Kidora.",
+   "<strong>Che cosa è cambiato alle Jeunes-Rives</strong> (dato del 29 dicembre 2026): il parcheggio è stato chiuso definitivamente a inizio 2026; la RTS cita come alternativa il park-and-ride di Nid-du-Crô. La parte posteriore (settore 2) è in cantiere fino all’estate 2027. In riva all’acqua, il <strong>Café-Bain</strong> di Caritas è aperto da mercoledì a domenica dalle 9 alle 22, con accesso al lago e, nella stagione fredda, due saune."
   ]
  },
  "zurich": {

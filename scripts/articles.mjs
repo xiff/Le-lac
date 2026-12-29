@@ -883,7 +883,7 @@ for (const { img, altIA, ...a } of [...articlesSaisons(DEJA), ...articleComparat
 // Dates de publication (et de mise à jour quand elle diffère), réparties sur les deux semaines du 28 octobre au 12 novembre 2026.
 const DATES = {
   'choc-thermique-eau-froide': ['2026-10-28', '2026-11-17'], 'plages-lac-zurich': ['2026-10-28', '2026-11-13'],
-  'temperature-lac-neuchatel': ['2026-10-28', '2026-11-24'], 'plages-lac-neuchatel': ['2026-10-28', '2026-11-13'],
+  'temperature-lac-neuchatel': ['2026-10-28', '2026-11-24'], 'plages-lac-neuchatel': ['2026-10-28', '2026-12-29'],
   'saunas-bord-du-leman': ['2026-10-29', '2026-11-24'], 'buvettes-restaurants-bord-du-leman': ['2026-10-29', '2026-12-01'],
   'plages-lac-lugano': ['2026-10-29', '2026-11-13'], 'temperature-lac-zurich': ['2026-10-30', '2026-11-24'],
   'plages-lac-bienne': ['2026-10-30', '2026-11-13'], 'bise-leman': ['2026-10-30', '2026-11-02'],
@@ -892,11 +892,11 @@ const DATES = {
   'paddle-leman': ['2026-11-01', '2026-12-01'], 'plages-lac-constance': ['2026-11-01', '2026-11-13'],
   'temperature-lac-bienne': ['2026-11-01', '2026-11-24'], 'plages-lac-morat': ['2026-11-02', '2026-11-13'],
   'plages-geneve': ['2026-11-02', '2026-12-22'], 'plages-lac-majeur': ['2026-11-02', '2026-11-13'],
-  'bain-d-hiver-zurich': ['2026-11-02', '2026-12-01'], 'plages-lac-lucerne': ['2026-11-03', '2026-11-13'],
+  'bain-d-hiver-zurich': ['2026-11-02', '2026-12-29'], 'plages-lac-lucerne': ['2026-11-03', '2026-11-13'],
   'temperature-lac-thoune': ['2026-11-03'], 'kitesurf-windsurf-wingfoil-leman': ['2026-11-03', '2026-11-17'],
   'plages-lac-gruyere': ['2026-11-04', '2026-11-13'], 'temperature-lac-gruyere': ['2026-11-04'],
   'plages-lac-zoug': ['2026-11-04', '2026-11-13'], 'materiel-bain-d-hiver': ['2026-11-05', '2026-12-15'],
-  'plages-lac-brienz': ['2026-11-05', '2026-11-13'], 'saunas-lac-de-zurich': ['2026-11-05', '2026-12-01'],
+  'plages-lac-brienz': ['2026-11-05', '2026-11-13'], 'saunas-lac-de-zurich': ['2026-11-05', '2026-12-29'],
   'plages-lac-bret': ['2026-11-05', '2026-11-13'], 'temperature-lac-leman': ['2026-11-06'],
   'temperature-lac-constance': ['2026-11-06'], 'plages-lac-hallwil': ['2026-11-06', '2026-11-13'],
   'plages-leman-rive-francaise': ['2026-11-07', '2026-12-15'], 'plages-lac-sion': ['2026-11-07', '2026-11-13'],
@@ -906,7 +906,7 @@ const DATES = {
   'plages-lac-sarnen': ['2026-11-09', '2026-11-13'], 'temperature-lac-majeur': ['2026-11-09'],
   'plages-lac-silvaplana': ['2026-11-10', '2026-11-13'], 'afterdrop-se-rechauffer': ['2026-11-10', '2026-11-12'],
   'plages-lac-brenets': ['2026-11-10'], 'temperature-lac-lucerne': ['2026-11-10', '2026-11-24'],
-  'plages-lac-sempach': ['2026-11-11', '2026-11-13'], 'bain-d-hiver-neuchatel-bienne-morat': ['2026-11-11'],
+  'plages-lac-sempach': ['2026-11-11', '2026-11-13'], 'bain-d-hiver-neuchatel-bienne-morat': ['2026-11-11', '2026-12-29'],
   'temperature-lac-morat': ['2026-11-11', '2026-11-24'], 'plages-lac-untersee': ['2026-11-12', '2026-11-13'],
   'temperature-lac-brienz': ['2026-11-12'], 'plages-lac-baldegg': ['2026-11-12', '2026-11-13'],
   'coupe-de-noel-geneve': ['2026-11-15'],
@@ -956,7 +956,7 @@ LACS_GUIDES.forEach((l, i) => { DATES[`lac-${l}-sable-familles-coucher-de-soleil
 }
 // Articles d'hiver du 9 décembre 2026 (articles.hiver2*.mjs), resserrés du 10 au 14 décembre à la demande de l'éditeur : datés après la replanification pour ne pas décaler les articles déjà programmés.
 Object.assign(DATES, { 'marches-de-noel-bord-des-lacs': ['2026-12-10'], 'bains-du-nouvel-an-suisse': ['2026-12-10'], 'bain-d-hiver-qui-doit-demander-avis-medical': ['2026-12-11'],
-  'fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver': ['2026-12-11'], 'pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver': ['2026-12-12'], 'prix-saunas-bains-d-hiver-suisse': ['2026-12-12'],
+  'fondue-vue-sur-le-lac-buvettes-ouvertes-en-hiver': ['2026-12-11'], 'pourquoi-le-lac-est-plus-chaud-que-l-air-en-hiver': ['2026-12-12'], 'prix-saunas-bains-d-hiver-suisse': ['2026-12-12', '2026-12-29'],
   'balades-d-hiver-bord-du-lac-transports-publics': ['2026-12-13'], 'bise-noire-bise-claire': ['2026-12-13'], 'oiseaux-d-hiver-lacs-suisses': ['2026-12-14'], 'bain-d-hiver-avec-des-enfants': ['2026-12-14'] });
 Object.assign(DATES, { 'combien-de-temps-dans-l-eau-froide-selon-la-temperature': ['2027-02-02'], 'trop-froid-apres-le-bain-que-faire': ['2027-02-05'], 'bain-froid-sommeil-stress-immunite-science': ['2027-02-09'], 'pourquoi-le-leman-ne-gele-jamais': ['2027-02-12'], 'sac-du-bain-d-hiver-check-list': ['2027-02-16'], 'nager-rhone-aar-en-hiver': ['2027-02-19'], 'abonnements-sauna-bain-d-hiver-prix': ['2027-02-23'], 'lac-le-plus-froid-de-suisse-en-hiver': ['2027-02-26'], 'pourquoi-le-lac-reste-froid-au-printemps': ['2027-03-02'], 'premier-bain-de-l-annee-a-partir-de-quand': ['2027-03-05'], 'quand-l-eau-atteint-15-et-18-degres': ['2027-03-08'], 'peche-lacs-suisses-permis-par-canton': ['2027-03-11'], 'lacs-de-montagne-degel-quand-y-monter': ['2027-03-14'], 'cygnes-et-petits-au-printemps-garder-ses-distances': ['2027-03-17'], 'pollen-algues-mousse-sur-le-lac-au-printemps': ['2027-03-20'], 'paques-bord-du-lac-idees-temps-incertain': ['2027-03-23'], 'terrasses-soleil-bord-du-lac-printemps': ['2027-03-26'], 'crues-de-printemps-niveau-des-lacs-plages-fermees': ['2027-03-30'], 'acheter-ou-louer-paddle-comparatif': ['2027-04-02'], 'debuter-wing-foil-ecoles-spots-suisse': ['2027-04-05'], 'tour-du-lac-a-velo': ['2027-04-08'], 'pique-nique-barbecue-bord-du-lac': ['2027-04-11'], 'kayak-printemps-eau-froide': ['2027-04-14'], 'vents-de-printemps-regates': ['2027-04-17'], 'nettoyage-des-rives-benevoles-lac': ['2027-04-20'], 'lever-de-soleil-lacs-suisses': ['2027-04-23'], 'ouverture-piscines-bains-lac-2027-dates': ['2027-04-26'], 'premiere-traversee-lac-a-la-nage-preparer': ['2027-04-29'] }); // février-avril : articles pratiques et de saison
 Object.assign(DATES, {'moustiques-taons-tiques-bord-du-lac': ['2027-05-04'], 'creme-solaire-et-lacs': ['2027-05-11'], 'otite-du-baigneur-oreilles': ['2027-05-17'], 'algues-herbiers-nager-dans-les-plantes': ['2027-05-23'], 'nager-le-crawl-en-lac-debuter': ['2027-05-29'], 's-orienter-en-eau-libre-reperes': ['2027-05-13'], 'lunettes-de-natation-eau-libre-choisir': ['2027-05-19'], 'baignade-de-nuit-securite': ['2027-05-25'], 'plages-accessibles-fauteuil-roulant': ['2027-06-03'], 'lacs-de-baignade-en-train-sans-voiture': ['2027-06-09'], 'plages-ombragees-arbres-canicule': ['2027-06-15'], 'plages-toboggan-plongeoir-enfants': ['2027-06-21'], 'snorkeling-lacs-suisses': ['2027-06-06'], 'plongee-bouteille-lacs-suisses': ['2027-06-12'], 'couleur-des-lacs-turquoise-pourquoi': ['2027-06-18'], 'silure-et-brochet-poissons-des-lacs': ['2027-06-24'], 'regles-de-navigation-distance-baigneurs': ['2027-06-27'], 'bateaux-electriques-location-lacs': ['2027-07-03'], 'camping-bord-du-lac-suisse': ['2027-07-09'], 'bivouac-camper-sauvage-bord-du-lac-regles': ['2027-07-15'], 'feux-d-artifice-1er-aout-bord-du-lac': ['2027-07-21'], 'cinema-open-air-bord-du-lac': ['2027-07-27'], 'proteger-telephone-cles-objets-plage': ['2027-07-30'], 'chien-qui-nage-precautions-lac': ['2027-07-06'], 'randonnee-et-baignade-lac-de-montagne-securite': ['2027-07-24'], 'triathlon-lacs-suisses-debuter': ['2027-07-18'], 'boire-l-eau-du-lac-eau-potable': ['2027-08-02'], 'lac-ou-piscine-que-choisir': ['2027-08-07'], 'nettoyer-secher-materiel-especes-invasives': ['2027-08-11'], 'trousse-premiers-secours-plage': ['2027-08-16'], 'paddle-avec-enfant-ou-chien': ['2027-08-20'], 'eau-chaude-en-surface-froide-en-dessous': ['2027-08-25'], 'derniers-bains-de-septembre-lacs-les-plus-chauds': ['2027-09-01'], 'quand-le-lac-se-refroidit-en-automne': ['2027-09-07'], 'passer-du-bain-d-ete-au-bain-d-hiver': ['2027-09-13'], 'balades-vignobles-bord-du-lac-automne': ['2027-09-19'], 'couleurs-d-automne-lacs-de-montagne': ['2027-10-03'], 'migration-oiseaux-automne-lacs': ['2027-10-13'], 'tempetes-d-automne-vagues-lac': ['2027-10-24'], 'ranger-hiverner-paddle-kayak-materiel': ['2027-11-05']}); // mai-novembre : articles pratiques d'été et d'automne
